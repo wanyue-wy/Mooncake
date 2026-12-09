@@ -1,0 +1,30 @@
+python/tests/packaging/test_installed_wheel.py
+  s_287de7f500a707::t_ef7ae6e4d1709e 22,224-236,331,334,339,344
+  s_287de7f500a707::t_9aa43e754e4ec9 19-21
+  s_287de7f500a707::t_b3b8f8a296ac3a 221-223
+  s_287de7f500a707::t_4ef393423f3e2b 237-239
+  s_287de7f500a707::t_a3a87ed2514e1a 328-330
+  s_287de7f500a707::t_9b1e45e0744909 332-333
+  s_287de7f500a707::t_b1d3598cb8231b 335-338
+  s_287de7f500a707::t_fff6f1111940de 340-343
+  s_287de7f500a707::t_afb4972b3a1181 345-347
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "15790f8ba192b67dbbb4dbb1e91d6239757a8d84",
+  "prompts": {},
+  "sessions": {
+    "s_287de7f500a707": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259e9-ebbf-7932-962a-8ef8fa5849d6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ef7ae6e4d1709e": 22
+  }
+}
