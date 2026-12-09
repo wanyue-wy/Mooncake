@@ -1,0 +1,78 @@
+python/mooncake/store/__init__.py
+  s_c1f9880d48fb31::t_4d40796695f540 9,67,126,165,168-169,172
+python/mooncake/structured_object_store.py
+  s_c1f9880d48fb31::t_4d40796695f540 6649,6659,6667,6813,6991
+  s_c1f9880d48fb31::t_4492c0bebaf7f3 6817-6818
+docs/source/api-reference/python/mooncake-store.md
+  s_c1f9880d48fb31::t_4d40796695f540 25-30,2333
+  s_c1f9880d48fb31::t_4492c0bebaf7f3 31-32
+scripts/e2e/python/verify_xpu_wheel.py
+  s_c1f9880d48fb31::t_4d40796695f540 50-52
+scripts/test_drain_http_api.py
+  s_c1f9880d48fb31::t_4d40796695f540 29
+mooncake-store/benchmarks/store_kv_bench.py
+  s_c1f9880d48fb31::t_4d40796695f540 59,790
+.github/workflows/nightly.yml
+  s_c1f9880d48fb31::t_71109a7b6b9797 136
+mooncake-store-rs/README.md
+  s_c1f9880d48fb31::t_4d40796695f540 9-10,59,61-63,65
+mooncake-wheel/tests/test_mlu_tensor.py
+  s_c1f9880d48fb31::t_4d40796695f540 1
+python/mooncake/_launcher.py
+  s_c1f9880d48fb31::t_4492c0bebaf7f3 4-5
+  s_c1f9880d48fb31::t_4d40796695f540 3
+scripts/ci/run_store_rs_smoke.sh
+  s_c1f9880d48fb31::t_62767b5b94c4bd 13-17
+  s_c1f9880d48fb31::t_4d40796695f540 18,21,24,87-90,138,150,153
+  s_c1f9880d48fb31::t_f9e688112e1d2e 12
+scripts/e2e/python/test_hicache_storage_mooncake_backend.py
+  s_c1f9880d48fb31::t_4492c0bebaf7f3 319
+docs/source/api-reference/python/store-rs.md
+  s_c1f9880d48fb31::t_4d40796695f540 4
+mooncake-store/benchmarks/store_kv_bench.md
+  s_c1f9880d48fb31::t_4d40796695f540 173-174,187-188,289
+docs/source/deployment/store-rs/testing.md
+  s_c1f9880d48fb31::t_4d40796695f540 13-15
+python/tests/packaging/test_project.py
+  s_c1f9880d48fb31::t_4492c0bebaf7f3 340
+mooncake-store/benchmarks/test_store_kv_bench.py
+  s_c1f9880d48fb31::t_4d40796695f540 526
+python/tests/store/test_facade.py
+  s_c1f9880d48fb31::t_4d40796695f540 35,95-97,106,135,275,320,322,331,333
+  s_c1f9880d48fb31::t_4492c0bebaf7f3 185-187
+scripts/build_wheel.sh
+  s_c1f9880d48fb31::t_4d40796695f540 217
+scripts/e2e/python/verify_rocm_wheel.py
+  s_c1f9880d48fb31::t_4d40796695f540 122
+.github/workflows/ci.yml
+  s_c1f9880d48fb31::t_4d40796695f540 1021
+docs/source/design/store/store-rs/features.md
+  s_c1f9880d48fb31::t_4492c0bebaf7f3 497-498
+docs/source/getting_started/supported-protocols.md
+  s_c1f9880d48fb31::t_4d40796695f540 595
+docs/source/getting_started/build.md
+  s_c1f9880d48fb31::t_4d40796695f540 228-230,261,263
+mooncake-store/tests/e2e/session_ranges_tcp_e2e.py
+  s_c1f9880d48fb31::t_4d40796695f540 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "521930f056c0bb0d2842bcf34caa3281be79379c",
+  "prompts": {},
+  "sessions": {
+    "s_c1f9880d48fb31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a94-64b7-7bc0-a6dc-ac82f4e3015e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_62767b5b94c4bd": 3,
+    "t_71109a7b6b9797": 4,
+    "t_f9e688112e1d2e": 2
+  }
+}
