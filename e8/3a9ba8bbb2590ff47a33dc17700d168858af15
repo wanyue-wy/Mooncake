@@ -1,0 +1,135 @@
+.github/workflows/_build-wheel.yaml
+  s_336a43890bc81b::t_50bc7b7ed54bfb 34,43-46,144-146,258-260,325,351-373,375
+  s_336a43890bc81b::t_2c01d222e09e2a 374,376
+python/mooncake/_launcher.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 3-5
+python/tests/store/p2p/test_p2p_cross_process_io.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 4-5
+mooncake-store/tests/e2e/run_nof_heartbeat_tcp_e2e.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 111
+mooncake-store-p2p/python/p2p_store_py_internal.h
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-275
+scripts/build_wheel.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 66,154-181,217,457-459,596-608
+  s_336a43890bc81b::t_baac77ab33d914 609
+mooncake-store-p2p/scripts/e2e/run-python-compat-e2e.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-13
+scripts/ci/tests/test_xpu_ci.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 341
+python/tests/store/p2p/async_store_integration.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-565
+docs/source/getting_started/supported-protocols.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 595
+docs/source/api-reference/python/store-rs.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 4
+CONTRIBUTING.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 207-211
+python/tests/packaging/test_project.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 36-39,60,340,367,385-387,415-431
+  s_336a43890bc81b::t_4a1c1f8e8c98e3 432-433
+python/tests/store/p2p/dummy_client_integration.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 6,19,22,44-63
+  s_336a43890bc81b::t_308d819aeaab84 64
+.github/workflows/integration-test.yml
+  s_336a43890bc81b::t_50bc7b7ed54bfb 42-48,181-182,197-200
+mooncake-store-p2p/CMakeLists.txt
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-5,8-9,56-60,63-71,74-110,114-115,121-122
+scripts/e2e/python/verify_xpu_wheel.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 16,47,50-52
+scripts/e2e/scripts/controller.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 90
+scripts/tone_tests/tests/test_suite_layout.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1,125,137-164,168,173,180-221
+python/mooncake/structured_object_store.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 6649,6659,6667,6813,6817-6818,6991
+.github/workflows/ci.yml
+  s_336a43890bc81b::t_50bc7b7ed54bfb 587,627,639-659,1128-1237,1264,1314-1317
+  s_336a43890bc81b::t_83fd6b85d55e1f 1318-1319
+mooncake-store-p2p/tests/posix_file_test.cpp
+  s_336a43890bc81b::t_50bc7b7ed54bfb 135-155,202
+docs/source/design/store/store-rs/features.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 497-498
+scripts/ci/run_store_p2p_smoke.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-46
+docs/source/getting_started/build.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 228-230,261,263
+docs/source/deployment/store-rs/testing.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 13-15,40,46,52
+CMakeLists.txt
+  s_336a43890bc81b::t_50bc7b7ed54bfb 173
+.github/workflows/nightly.yml
+  s_336a43890bc81b::t_50bc7b7ed54bfb 33-34,109,113,118,120,123-124,126,131,134,137-138,145,149,530,550,569-642,789,799
+mooncake-store-rs/README.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 9-10,59,61-63,65
+scripts/build_store_p2p_wheel.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-87
+python/tests/store/p2p/test_put_get_tensor.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-283
+python/tests/store/test_facade.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 35,92-97,106,113,132-135,167,182,185-187,191,246-275,320,322,331,333,356-359,371,373
+scripts/test_drain_http_api.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 22,29
+python/tests/store/p2p/test_p2p_distributed_object_store.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 13,17,30,41,101-128,167-198
+  s_336a43890bc81b::t_9dfff1a6c210c4 199
+mooncake-wheel/tests/test_mlu_tensor.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1
+python/tests/packaging/test_installed_wheel.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 14-22,53-78,86-103,120-128,130,175,205-267,273,279-313,327-361,368-389,391-428,432-433,435,437-450,461-472,476-484,486-492,494,515-541,552-560,562-569,697,716,727,744-869
+scripts/e2e/python/test_hicache_storage_mooncake_backend.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 37-39,49,58,64-69,71-99,123-125,131-176,193-201,203-220,222-223,244,257-283,323-328,330-349,352,378-383,386-441
+  s_336a43890bc81b::t_ea6b18df4f46e1 442
+mooncake-store/tests/e2e/session_ranges_tcp_e2e.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 7
+scripts/ci/run_store_p2p_nightly.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-39
+mooncake-store/benchmarks/store_kv_bench.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 173-174,187-188,289
+mooncake-store-p2p/python/p2p_store_py.cpp
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-7,17,21-23,26,28,34,36-40,42-43,45-49,51,54-57,62,64,66,72,80,83,85,91-101,105-107,110-112,114,119,129,132-133,135-145,148-149,152-153,157,173,197-212,214-216,242-243,246,249,261-262,271-272,277,280,296,301,309,317,331,337,349,373,378,382-387,390-391,401,406,412,414-417,421-431,433-438,450-453,459,466,472,478,492,534,540-541,543-553,555,558,568,573-581,584-586,597,612,615-619,623-647,649,652,673-677,679-680,686,692-698,715-716,724,739,744,746-747,752,757-762,771,777-787,791,795-796,800-802,813-814,830,843,860,877,911,917-920,927-944,950,965-1003,1006,1054,1064,1375-1378,1380,1388,1393-1395,1400,1407,1412,1415,1421-1423,1562,1565,1621-1622,1639-1641,1720-1721,1726
+.github/workflows/release-memfabric.yaml
+  s_336a43890bc81b::t_50bc7b7ed54bfb 148
+scripts/e2e/python/verify_rocm_wheel.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 75,118,122
+scripts/tone_tests/scripts/run_test.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 22,62,66-72,93,95,119,121
+python/tests/store/p2p/test_p2p_multi_dummy_clients.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-63
+pyproject.toml
+  s_336a43890bc81b::t_50bc7b7ed54bfb 101-102,126
+docs/source/api-reference/python/mooncake-store.md
+  s_336a43890bc81b::t_50bc7b7ed54bfb 25-32,2333
+mooncake-store/benchmarks/store_kv_bench.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 57-59,790,862
+mooncake-store-p2p/scripts/tests/client/test-client-rw-cli.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-61
+mooncake-store-p2p/src/CMakeLists.txt
+  s_336a43890bc81b::t_50bc7b7ed54bfb 284-287,291-292,300-306
+python/mooncake/store/__init__.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 9,67,115-116,123,126,151,159,165,168-169,172
+scripts/e2e/scripts/test_hicache_storage_mooncake_store_p2p.sh
+  s_336a43890bc81b::t_50bc7b7ed54bfb 1-38
+mooncake-store/benchmarks/test_store_kv_bench.py
+  s_336a43890bc81b::t_50bc7b7ed54bfb 526,529,549
+mooncake-store-p2p/scripts/lib/integration_utils.sh
+  s_336a43890bc81b::t_f8ca2109ed4d94 1-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e83a9ba8bbb2590ff47a33dc17700d168858af15",
+  "prompts": {},
+  "sessions": {
+    "s_336a43890bc81b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b6c-7570-73a1-b55a-56d736834ae2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_50bc7b7ed54bfb": 2
+  }
+}
