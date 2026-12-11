@@ -1,0 +1,83 @@
+scripts/tone_tests/python/test_hicache_storage_mooncake_backend.py
+  s_69ef38a7c05925::t_0d2c4cccbdad5e 203-210
+  s_69ef38a7c05925::t_c65205d9fede12 97,174,178
+  s_18572645ab50d4::t_317aefebb35e0d 180
+  s_69ef38a7c05925::t_91b8ab587738d0 113
+  s_69ef38a7c05925::t_bb3c33431db5a4 106
+  s_18572645ab50d4::t_eabaeb418c3fad 212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3d0c3b0c0a1acfe0982116d3c3446e8feee959d1",
+  "prompts": {},
+  "sessions": {
+    "s_18572645ab50d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f16-c712-7a11-b8f0-7dca876537a8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_287de7f500a707": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259e9-ebbf-7932-962a-8ef8fa5849d6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_69ef38a7c05925": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e16-4a7c-7f92-b59e-feb43f65869a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_7eef806f4e25bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f70-bc19-7420-b87a-9f21a3abb34c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_8729579f661a84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25600-f84e-7353-9f7e-8a2fa09267cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_8e8bb0a5f0f4d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f6d-b4c8-7ed3-9cb2-318391ebe002",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_c1f9880d48fb31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a94-64b7-7bc0-a6dc-ac82f4e3015e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_f8de25a0347c1e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26313-93f1-7a51-98c4-288161e79cf0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ef7ae6e4d1709e": 22
+  }
+}
