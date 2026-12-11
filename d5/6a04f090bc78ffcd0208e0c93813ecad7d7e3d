@@ -1,0 +1,19 @@
+.github/workflows/ci.yml
+  s_56e241a3b8fa79::t_3f5c9cdc01350d 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d56a04f090bc78ffcd0208e0c93813ecad7d7e3d",
+  "prompts": {},
+  "sessions": {
+    "s_56e241a3b8fa79": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263dc-0757-73b1-8932-6ec1adc0b19b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
