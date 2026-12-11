@@ -1,0 +1,27 @@
+python/tests/store/p2p/async_store_integration.py
+  s_f8de25a0347c1e::t_b754ee3aa153a3 213,217
+  s_f8de25a0347c1e::t_2cfbff0e05c624 210-212
+  s_f8de25a0347c1e::t_d75d04491b50c5 214-216
+  s_f8de25a0347c1e::t_13d2ec265a4c20 218-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "400aef74758dc28665ccd61707180d31bc7b4b65",
+  "prompts": {},
+  "sessions": {
+    "s_f8de25a0347c1e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26313-93f1-7a51-98c4-288161e79cf0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6cef94a49daff9": 6,
+    "t_b754ee3aa153a3": 9,
+    "t_e949cf863f55db": 6
+  }
+}
