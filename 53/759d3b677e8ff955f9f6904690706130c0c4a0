@@ -1,0 +1,19 @@
+scripts/build_store_p2p_wheel.sh
+  s_8f4b1c998c8d21::t_02b2c45d92648e 18,25-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "53759d3b677e8ff955f9f6904690706130c0c4a0",
+  "prompts": {},
+  "sessions": {
+    "s_8f4b1c998c8d21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2645f-1fb6-7593-a641-e4a875c4d660",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
