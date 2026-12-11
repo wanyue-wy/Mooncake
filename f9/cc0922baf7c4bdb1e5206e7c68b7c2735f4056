@@ -1,0 +1,50 @@
+mooncake-transfer-engine/tests/rdma_endpoint_reestablish_test.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 834,838,857-858,866
+mooncake-transfer-engine/tests/worker_pool_rail_state_test.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 74
+mooncake-store-p2p/tests/real_client_deployment_test.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 528
+mooncake-store/tests/bucket_backend_config_test.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 104-107
+mooncake-store-p2p/src/client/client_resources.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 454-457
+mooncake-store-p2p/tests/stress_workload_test.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 180-182
+mooncake-transfer-engine/tests/transfer_metadata_test.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 159-160,240,246-247,272,297,308,911,950
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 2594
+mooncake-store-p2p/include/client/tiered_cache/scheduler/client_scheduler_interface.h
+  s_f4ba7630fdeee7::t_612322cdbe7450 9
+mooncake-store-p2p/include/client/tiered_cache/event_driven_scheduler/tier_roles.h
+  s_f4ba7630fdeee7::t_612322cdbe7450 11
+mooncake-store-p2p/src/client/p2p_dummy_client.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 590-591
+mooncake-store-p2p/include/client/tiered_cache/event_driven_scheduler/event_driven_stats_collector.h
+  s_f4ba7630fdeee7::t_612322cdbe7450 9
+mooncake-store-p2p/src/client/p2p_real_client_runtime.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 1063-1064
+mooncake-store-p2p/tests/p2p_client_integration_cross_process_test.cpp
+  s_f4ba7630fdeee7::t_612322cdbe7450 1038-1039
+mooncake-store-p2p/include/client/tiered_cache/event_driven_scheduler/event_driven_policy.h
+  s_f4ba7630fdeee7::t_612322cdbe7450 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f9cc0922baf7c4bdb1e5206e7c68b7c2735f4056",
+  "prompts": {},
+  "sessions": {
+    "s_f4ba7630fdeee7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26461-8b70-7b91-8c00-58631cccd96d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_612322cdbe7450": 2
+  }
+}
