@@ -1,0 +1,38 @@
+.github/workflows/nightly.yml
+  s_8729579f661a84::t_a2f238500aa66f 528,548
+  s_8729579f661a84::t_2057228c3bf607 33-34,109,113,118,125,130,136,143,787
+  s_8729579f661a84::t_150ff7532e5acf 135
+docs/source/deployment/store-rs/testing.md
+  s_8729579f661a84::t_a2f238500aa66f 13-15,40,46,52
+scripts/tone_tests/tests/test_suite_layout.py
+  s_8729579f661a84::t_150ff7532e5acf 144-146
+  s_8729579f661a84::t_d7f9db5746674a 177-179
+  s_8729579f661a84::t_0ba4754db890f6 180-182
+  s_8729579f661a84::t_2057228c3bf607 1,125,137-143,147-163
+CONTRIBUTING.md
+  s_8729579f661a84::t_539c162b44582e 207-211
+.github/workflows/_build-wheel.yaml
+  s_8729579f661a84::t_47ece27c93049e 375
+  s_8729579f661a84::t_2057228c3bf607 34
+  s_8729579f661a84::t_93bbb00b043c02 325,351-374
+  s_8729579f661a84::t_8e52f228f9ac81 376
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a04de7837aef027fce3a6856038204821ef7715b",
+  "prompts": {},
+  "sessions": {
+    "s_8729579f661a84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25600-f84e-7353-9f7e-8a2fa09267cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_539c162b44582e": 1
+  }
+}

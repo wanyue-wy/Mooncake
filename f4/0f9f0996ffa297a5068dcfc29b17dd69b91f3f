@@ -1,0 +1,28 @@
+mooncake-store-p2p/src/client/data_manager/v1/data_manager_v1.cpp
+  s_f8de25a0347c1e::t_0adb97f438d25e 2166,2186
+  s_f8de25a0347c1e::t_d7483f9692017a 100-101
+  s_f8de25a0347c1e::t_6f5a5d71d822bd 31-34,97-99,102-106,1607,1764
+mooncake-store-p2p/src/CMakeLists.txt
+  s_f8de25a0347c1e::t_6f5a5d71d822bd 183-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f40f9f0996ffa297a5068dcfc29b17dd69b91f3f",
+  "prompts": {},
+  "sessions": {
+    "s_f8de25a0347c1e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26313-93f1-7a51-98c4-288161e79cf0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0adb97f438d25e": 3,
+    "t_6f5a5d71d822bd": 4,
+    "t_d7483f9692017a": 4
+  }
+}
