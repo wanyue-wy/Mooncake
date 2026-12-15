@@ -1,0 +1,75 @@
+mooncake-store-p2p/src/client/p2p_real_client.cpp
+  s_c9a6381bec2ead::t_fd23a383d8d97a 35-40,42-44,67,72,97,161,302,316
+  s_e788da4646b2a0::t_0fb96ce75cc183 68-71,98-99,125,174,216,300,314
+  s_e788da4646b2a0::t_cea0615480f936 34,41
+  s_e788da4646b2a0::t_0970ff87a3ec3e 33,107,126-127,135-136,155-158,175-176,178,199,217-218,220,235-236,248-250,253,271-273,276,297-299,311-313,325-328,330
+mooncake-store-p2p/src/client/client_resources.cpp
+  s_62e3f5cf590661::t_558b81bce93882 88
+mooncake-store-p2p/python/p2p_store_py.cpp
+  s_c9a6381bec2ead::t_ccd2512b66bbfb 253,255,257,266-267,291,293,346,348,367,369,400,402,451,455,542-543,549,552-553,558-559,574,578-579,595,618-619,623-624,636-637,641,679,726-728,751,755,795,845-847,858,874,894,917-918,1072,1074,1088,1090,1104,1106,1118,1120,1133,1135,1148,1150,1162,1164,1176,1178,1190,1192,1203,1205,1213,1215-1217,1227,1229,1346,1348,1362,1364,1386-1388,1410,1412,1435-1437,1463-1465,1490,1492,1510,1512,1540,1542,1567,1569,1601-1603,1634
+  s_c9a6381bec2ead::t_b17068b03cdf72 1633,1635,1652,1654,1667,1669
+mooncake-store-p2p/include/client/p2p_real_client.h
+  s_c9a6381bec2ead::t_21b3d7d593aae2 462
+  s_c9a6381bec2ead::t_3b92a1299cf7c2 463-464
+mooncake-store-p2p/src/client/p2p_real_client_runtime.cpp
+  s_c9a6381bec2ead::t_21b3d7d593aae2 237-242,245-246,290,307-309
+  s_c9a6381bec2ead::t_fd23a383d8d97a 199,214-236,311-312,385,448,625-626,645,817,869,970,1086,1253,1273
+  s_e788da4646b2a0::t_0fb96ce75cc183 310,371,382,547,589,627,689,818,895,971,1084,1209,1407,1458,1498
+  s_c9a6381bec2ead::t_9695c391ef94d8 198
+  s_c9a6381bec2ead::t_24378aaac81e03 200
+  s_c9a6381bec2ead::t_9c96f18284d390 313
+  s_c9a6381bec2ead::t_92a9fc440a3b6e 447
+  s_c9a6381bec2ead::t_40d7cb7ac5a18e 449-450
+  s_e788da4646b2a0::t_6e7c56de01eaf7 546
+  s_e788da4646b2a0::t_4a5548ca51d8e9 548-549
+  s_c9a6381bec2ead::t_ed125febf457eb 624
+  s_c9a6381bec2ead::t_e8be5360a2cc86 644
+  s_c9a6381bec2ead::t_75d98174307de3 646-647
+  s_e788da4646b2a0::t_2f3757d92abd71 690-692
+  s_c9a6381bec2ead::t_b5cd0af330187d 868
+  s_c9a6381bec2ead::t_f9cfd1f5b62695 870-871
+  s_e788da4646b2a0::t_3c09b59d85c279 1083
+  s_c9a6381bec2ead::t_4f26ed8a9d4954 1274-1276
+  s_e788da4646b2a0::t_d937f4d103075f 1496-1497
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "40967aca8c4bd138005cc32f464ee07d2f04c88b",
+  "prompts": {},
+  "sessions": {
+    "s_62e3f5cf590661": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273f2-774b-7e32-a14e-270dc0f0bf8f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_c9a6381bec2ead": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2792a-7081-7963-a634-5365ee63d5c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_e788da4646b2a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27934-3fe7-7973-aacf-ceada531a6f1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0fb96ce75cc183": 3,
+    "t_21b3d7d593aae2": 2,
+    "t_253e8185d9983a": 2,
+    "t_558b81bce93882": 1,
+    "t_ccd2512b66bbfb": 2,
+    "t_cea0615480f936": 2,
+    "t_fd23a383d8d97a": 1
+  }
+}
