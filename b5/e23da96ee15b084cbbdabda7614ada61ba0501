@@ -1,0 +1,19 @@
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  s_8416ef3270bba9::t_674538ed7020e0 1752,1786-1787
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b5e23da96ee15b084cbbdabda7614ada61ba0501",
+  "prompts": {},
+  "sessions": {
+    "s_8416ef3270bba9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fa2-09cc-79a0-9647-605c0350a3cd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
