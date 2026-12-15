@@ -1,10 +1,3 @@
-scripts/tone_tests/python/test_hicache_storage_mooncake_backend.py
-  s_69ef38a7c05925::t_0d2c4cccbdad5e 203-210
-  s_69ef38a7c05925::t_c65205d9fede12 97,174,178
-  s_18572645ab50d4::t_317aefebb35e0d 180
-  s_69ef38a7c05925::t_91b8ab587738d0 113
-  s_69ef38a7c05925::t_bb3c33431db5a4 106
-  s_18572645ab50d4::t_eabaeb418c3fad 212
 ---
 {
   "schema_version": "authorship/3.0.0",
