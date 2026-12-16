@@ -1,0 +1,19 @@
+mooncake-store-p2p/src/client/tiered_cache/tiers/storage_tier.cpp
+  s_1e0eaa40d0bc2d::t_85e2038dec00da 12-13,50-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a131f8e7244b85fee89a43d7e9852777d13e7e47",
+  "prompts": {},
+  "sessions": {
+    "s_1e0eaa40d0bc2d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e03-6292-7c20-847e-d40d527deb6f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
