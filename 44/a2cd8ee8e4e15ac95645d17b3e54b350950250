@@ -1,0 +1,92 @@
+scripts/tone_tests/scripts/run_test.sh
+  s_4c478a277775f8::t_4cf0fc5facb9cc 61-63,87,89,113,115-116
+.github/workflows/integration-test.yml
+  s_4c478a277775f8::t_4cf0fc5facb9cc 174,189-192
+docs/source/getting_started/build.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 228-229,260-261,263-265
+python/mooncake/structured_object_store.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 6649,6659,6667,6813,6817,6990
+scripts/e2e/python/verify_xpu_wheel.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 16,47,50
+.github/workflows/e2e-ci.yml
+  s_4c478a277775f8::t_4cf0fc5facb9cc 5
+mooncake-store/benchmarks/test_store_kv_bench.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 526,529,549
+mooncake-store/tests/e2e/session_ranges_tcp_e2e.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 7
+mooncake-store/benchmarks/store_kv_bench.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 173-174,187-188,289
+.github/workflows/_build-wheel.yaml
+  s_4c478a277775f8::t_4cf0fc5facb9cc 34,251
+.github/workflows/nightly.yml
+  s_4c478a277775f8::t_4cf0fc5facb9cc 33-34,109-110,114,119,123-124,126,131,136-139,146,530,550-551,716
+mooncake-store-rs/README.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 9-10,59,61-62,64-65
+python/mooncake/_launcher.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 3-7,41,47,51,55
+scripts/build_wheel.sh
+  s_4c478a277775f8::t_4cf0fc5facb9cc 188
+docs/source/deployment/store-rs/testing.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 13-15,40,51-52
+.github/workflows/ci.yml
+  s_4c478a277775f8::t_4cf0fc5facb9cc 998
+mooncake-store/benchmarks/store_kv_bench.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 57-59,790,862
+.github/workflows/release-memfabric.yaml
+  s_4c478a277775f8::t_4cf0fc5facb9cc 148
+scripts/test_drain_http_api.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 22,29
+mooncake-store/tests/e2e/run_nof_heartbeat_tcp_e2e.sh
+  s_4c478a277775f8::t_4cf0fc5facb9cc 111
+python/tests/packaging/test_installed_wheel.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 49-50,52-78,97,103-104,110,112,117,122-123,130-142,157-158,162-173,176-181,195-196,213,219,225-228,242-243,247-269,273-274,276,292-295,298-312,314-322,325,345-359,361,372,501,520,531
+docs/source/api-reference/python/store-rs.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 4
+python/mooncake/store/__init__.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 9,67,100-101,108,111,125,132,138,141,144
+docs/source/design/store/store-rs/features.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 497
+python/tests/store/test_facade.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 35,92-93,102,109,128-129,161,176,179,183,195,240,242,251,253,276,289
+scripts/e2e/python/test_hicache_storage_mooncake_backend.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 37-39,49-50,54-61,63-64,69-70,72-73,78-100,125,131-132,149-176,178-182,204,256-265,269,295-327,329
+scripts/tone_tests/tests/test_suite_layout.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 124,136-139
+.github/workflows/ci_hygon.yml
+  s_4c478a277775f8::t_4cf0fc5facb9cc 5
+scripts/e2e/python/verify_rocm_wheel.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 75,118,122
+scripts/ci/tests/test_xpu_ci.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 341
+scripts/ci/run_store_rs_smoke.sh
+  s_4c478a277775f8::t_4cf0fc5facb9cc 12,15-22,81-87,129-145
+  s_4c478a277775f8::t_3c93281bf03612 146
+mooncake-wheel/tests/test_mlu_tensor.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 1
+CONTRIBUTING.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 207-211
+scripts/e2e/scripts/controller.sh
+  s_4c478a277775f8::t_4cf0fc5facb9cc 90
+docs/source/getting_started/supported-protocols.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 595
+docs/source/api-reference/python/mooncake-store.md
+  s_4c478a277775f8::t_4cf0fc5facb9cc 25-31,2332
+python/tests/packaging/test_project.py
+  s_4c478a277775f8::t_4cf0fc5facb9cc 335,362
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "44a2cd8ee8e4e15ac95645d17b3e54b350950250",
+  "prompts": {},
+  "sessions": {
+    "s_4c478a277775f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27da4-8609-7e61-b692-7bca98fddd47",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
