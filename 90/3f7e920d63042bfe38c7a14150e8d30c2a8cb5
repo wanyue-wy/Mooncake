@@ -1,0 +1,14 @@
+mooncake-store-p2p/tests/tiered_backend_test.cpp
+  h_983c86084bca81 136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "903f7e920d63042bfe38c7a14150e8d30c2a8cb5",
+  "prompts": {},
+  "humans": {
+    "h_983c86084bca81": {
+      "author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
