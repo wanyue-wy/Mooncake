@@ -1,0 +1,18 @@
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  h_983c86084bca81 4149
+mooncake-store-p2p/tests/p2p_client_http_endpoints_test.cpp
+  h_983c86084bca81 169-186
+mooncake-store-p2p/tests/real_client_deployment_test.cpp
+  h_983c86084bca81 1623-1690
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0b708f9353db589e881e1e1b68f037ec79bc81d0",
+  "prompts": {},
+  "humans": {
+    "h_983c86084bca81": {
+      "author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
