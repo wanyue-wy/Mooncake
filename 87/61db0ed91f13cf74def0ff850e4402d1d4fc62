@@ -1,0 +1,25 @@
+mooncake-store-p2p/include/common/network.h
+  s_98718729b51d8f::t_136596661414c4 4,24,43-46
+mooncake-store-p2p/src/common/network.cpp
+  s_98718729b51d8f::t_be127e55c97a46 13,15,171-209
+mooncake-store-p2p/tests/CMakeLists.txt
+  s_98718729b51d8f::t_a3c58f6848ff50 35
+mooncake-store-p2p/tests/network_test.cpp
+  s_98718729b51d8f::t_e5bc012090472a 1-230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8761db0ed91f13cf74def0ff850e4402d1d4fc62",
+  "prompts": {},
+  "sessions": {
+    "s_98718729b51d8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28323-e3a1-73d2-b8f9-ed036cd7fe50",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
