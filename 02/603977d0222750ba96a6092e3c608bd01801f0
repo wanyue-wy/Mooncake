@@ -1,0 +1,68 @@
+mooncake-store-p2p/include/client/p2p_client_service.h
+  s_e457e5fab8c965::t_1a7ec2bc609b25 29
+mooncake-store-p2p/include/client/data_manager_types.h
+  s_e457e5fab8c965::t_15b3b2b0df0677 25
+mooncake-store-p2p/src/ha/etcd_helper.cpp
+  s_8e7c70e272825b::t_eab1ea412988fe 165
+  s_91349312d2bc9f::t_86b7db877a4528 213
+mooncake-store-p2p/tests/real_client_deployment_test.cpp
+  s_e457e5fab8c965::t_002134f3514099 494
+mooncake-store-p2p/include/client/p2p_real_client.h
+  s_e457e5fab8c965::t_70b96250d75d86 15
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  s_8e7c70e272825b::t_958888910bd10b 554-558,796-797
+mooncake-store-p2p/tests/p2p_client_integration_in_process_test.cpp
+  s_8e7c70e272825b::t_900279f2b33a45 189-205
+mooncake-store-p2p/include/client/p2p_client_config.h
+  s_5bf155e07cac84::t_d3714457d45df8 3,9-11,33-42,80-178
+mooncake-store-p2p/include/client/p2p_client_config_builder.h
+  s_5bf155e07cac84::t_fb6329772b54d3 3-6,8-10,12-14,17-18,20,22,26,28-39,80-83,85-93,170,172-174,176,182-183,188-189,191,302-308,331-334,369-427
+mooncake-store-p2p/python/p2p_store_py.cpp
+  s_5bf155e07cac84::t_19b532f9708d8e 15,871,1740-1741
+mooncake-store-p2p/src/client/p2p_real_client_main.cpp
+  s_5bf155e07cac84::t_dd4fdba1c9a2f3 3-6,10,14-36,44-45,47-48,66,78,84,91,120,142-143,155,162-163,166,190
+mooncake-store-p2p/src/master/p2p_master_main.cpp
+  s_5bf155e07cac84::t_3db9021ba7e14b 467-468
+mooncake-store-p2p/tests/client_config_builder_test.cpp
+  s_5bf155e07cac84::t_c4fd92622efa92 11,152-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "02603977d0222750ba96a6092e3c608bd01801f0",
+  "prompts": {},
+  "sessions": {
+    "s_5bf155e07cac84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f8f-6527-7331-b8d0-d5498f3be779",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_8e7c70e272825b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ee1-788b-75c2-8590-0a051303305e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_91349312d2bc9f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28317-247f-7832-802a-77014c79380a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_e457e5fab8c965": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28242-bab5-7271-b711-95e94ba54f25",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
