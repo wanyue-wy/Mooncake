@@ -1,0 +1,60 @@
+mooncake-store-p2p/src/client/p2p_real_client_main.cpp
+  s_8e7c70e272825b::t_5e410846cde91c 3-4
+  s_8e7c70e272825b::t_0ab53455a4474d 5-6
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  s_8e7c70e272825b::t_90612715e85175 554-558,796-797
+mooncake-store-p2p/include/client/p2p_client_config.h
+  s_8e7c70e272825b::t_6171b44c552ee7 91,114,117-136,145,152,154,162,166,171
+  s_8e7c70e272825b::t_5e410846cde91c 116
+  s_8e7c70e272825b::t_cacc4a7dfc2a3e 88-90
+  s_8e7c70e272825b::t_525b1d948b675e 92-94,111-113
+  s_8e7c70e272825b::t_685ceccddaf362 115
+  s_8e7c70e272825b::t_452ce64489229f 137-139,142-144
+  s_8e7c70e272825b::t_ebec8bb71c2cbd 146-151
+  s_8e7c70e272825b::t_00697df44c3766 153
+  s_8e7c70e272825b::t_127f25b50315b8 155-157,159-161
+  s_8e7c70e272825b::t_f6e3925380be14 163-165
+  s_8e7c70e272825b::t_2d53886c9e977f 167-170
+  s_8e7c70e272825b::t_b21cda542c21ca 172-174
+mooncake-store-p2p/tests/p2p_client_integration_in_process_test.cpp
+  s_8e7c70e272825b::t_90612715e85175 189-205
+mooncake-store-p2p/include/client/data_manager_types.h
+  s_e457e5fab8c965::t_a10a73fa346fe7 25
+mooncake-store-p2p/include/client/p2p_client_service.h
+  s_e457e5fab8c965::t_4b96513dcb4726 29
+mooncake-store-p2p/include/client/p2p_real_client.h
+  s_e457e5fab8c965::t_e6fd1f3ad04ab6 15
+mooncake-store-p2p/tests/real_client_deployment_test.cpp
+  s_e457e5fab8c965::t_a699852eee71a9 494
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f1726c3f090e5a9a5e5ccbc27b57aef1cb6cffe7",
+  "prompts": {},
+  "sessions": {
+    "s_8e7c70e272825b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ee1-788b-75c2-8590-0a051303305e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_e457e5fab8c965": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28242-bab5-7271-b711-95e94ba54f25",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5e410846cde91c": 5,
+    "t_6171b44c552ee7": 5,
+    "t_90612715e85175": 9,
+    "t_aab8e768a78639": 13,
+    "t_c833789a86fc1c": 5
+  }
+}
