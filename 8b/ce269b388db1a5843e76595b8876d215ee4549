@@ -1,0 +1,228 @@
+mooncake-store-p2p/tests/data_manager/data_manager_rdma_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1-140
+mooncake-store-p2p/conf/data_manager.json
+  s_c57d0bb10d4472::t_38b33467321f0f 1-9
+docs/source/design/data-manager-components.svg
+  s_c57d0bb10d4472::t_38b33467321f0f 4-5,50,65
+mooncake-store-p2p/include/client/data_manager.h
+  s_c57d0bb10d4472::t_38b33467321f0f 3-6,8-18,21,26,33-34,38,42-55,61-154,160-162,167,173-191,193,195,198,211-213,218-219,221-222,229-230,232,235-236,238,240,243,251,254,265,267,273-274,281-283,286,289,295,297,299-300,302-303,305-306,308-309,321-324,327,342-343,346-527
+mooncake-store-p2p/include/client/data_manager/common.h
+  s_c57d0bb10d4472::t_38b33467321f0f 3-4,6-9,26,48,111,216
+mooncake-store-p2p/src/client/data_manager/eviction_policy.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,15,500
+mooncake-store-p2p/tests/data_manager/event_center_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 8,27-29,32,785
+mooncake-store-p2p/tests/data_manager/frequency_tracker_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 18,20,244,375
+mooncake-store-p2p/include/client/data_manager/eviction_policy.h
+  s_c57d0bb10d4472::t_38b33467321f0f 30,33,171
+mooncake-store-p2p/include/client/data_manager/evict_engine.h
+  s_c57d0bb10d4472::t_38b33467321f0f 3,42-45,48,101-103,169
+mooncake-store-p2p/tests/data_manager/evict_engine_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 17,37-46,49,185,347,419,916
+mooncake-store-p2p/tests/data_manager/tinylfu_sketch_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 6
+mooncake-store-p2p/tests/data_manager/transfer_coordinator_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 16,19,127
+mooncake-store-p2p/include/client/p2p_client_config_builder.h
+  s_c57d0bb10d4472::t_38b33467321f0f 41,55,133,135-136,243-249,258-263
+mooncake-store-p2p/conf/data_manager_configuration.md
+  s_c57d0bb10d4472::t_38b33467321f0f 1-42,50,54,77,79,87,91-92,96,121,126,128-133
+mooncake-store-p2p/include/ha/metadata_recovery_worker.h
+  s_c57d0bb10d4472::t_38b33467321f0f 18
+mooncake-store-p2p/src/client/data_manager/common.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,5,207
+mooncake-store-p2p/tests/p2p_client_metrics_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 463-465,481,513-517,521,531-534,557-560,589-590
+mooncake-store-p2p/include/client/p2p_client_service.h
+  s_c57d0bb10d4472::t_38b33467321f0f 36,49,279
+mooncake-store-p2p/include/common/types.h
+  s_c57d0bb10d4472::t_38b33467321f0f 153
+mooncake-store-p2p/src/client/data_manager/block_pool.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,26,441,571-572,948
+mooncake-store-p2p/tests/stress_workload_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 30,46,108,114
+mooncake-store-p2p/src/client/data_manager/movement_consumers.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,8,198,272
+mooncake-store-p2p/tests/data_manager/p2p_local_copy_engine_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 2,23-26,29,239,242,247,254,331,368,391,406,409,418,422,431-432,456-457,478-479,492-493,508-509,532-533,556-557,570,588,612
+mooncake-store-p2p/tests/p2p_client_integration_helper.h
+  s_c57d0bb10d4472::t_38b33467321f0f 24
+mooncake-store-p2p/src/client/data_manager/block_registry.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,9,278
+mooncake-store-p2p/include/client/data_manager_types.h
+  s_c57d0bb10d4472::t_38b33467321f0f 3,5,47,60,151
+mooncake-store-p2p/conf/data_manager_allocator_capacity.md
+  s_c57d0bb10d4472::t_38b33467321f0f 1,3,5-8,22-32,39,63-64
+mooncake-store-p2p/tests/data_manager/block_index_ordering_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,17-18,21,35-51,309
+mooncake-store-p2p/tests/data_manager/data_manager_transfer_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 19,22,149,157,166,292
+mooncake-store-p2p/tests/peer_client_process_test_helper.h
+  s_c57d0bb10d4472::t_38b33467321f0f 19,32,57,154-157,160,209
+mooncake-store-p2p/tests/data_manager/migration_engine_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 28-33,36,108,296,1293
+mooncake-store-p2p/include/client/data_manager/block_pool.h
+  s_c57d0bb10d4472::t_38b33467321f0f 12-13,25,165-166,168,194-196,202
+mooncake-store-p2p/include/client/data_manager/tier_graph.h
+  s_c57d0bb10d4472::t_38b33467321f0f 5,25-28,31,76-77,252
+mooncake-store-p2p/src/client/data_manager.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,10-11,13,20,27,178-180,184-186,199-201,210-212,224-225,307,317,335-341,343,380-381,405,434-439,444-445,448-453,477,485,487,522-541,543-547,549-551,553-555,557-559,561-566,568-570,572-587,589-591,593-595,597-599,623,628-629,785,791-817,825,858,861,866,871,874,881,1052,1063-1064,1086,1100,1110,1124,1144,1176-1179,1242,1266,1279-1280,1289-1290,1299-1302,1341-1344,1361,1370-1372,1389,1391-1393,1405,1420,1494,1525,1580,1609,1629,1637,1646-1647,1656,1668-1670,1698-1699,1726-1728,1772-1805,1860,1869,1897,1906,1965,2010,2023-2024,2034,2045-2047,2082,2094-2095,2150,2175,2194-2197,2247,2259-2260,2279,2286,2298,2303-2304,2327,2336,2341,2352,2361,2379,2414,2439,2462-2463,2466,2470
+mooncake-store-p2p/tests/stress_single_workload_runner.py
+  s_c57d0bb10d4472::t_38b33467321f0f 41,218,318,364-374,403
+mooncake-store-p2p/include/client/data_manager/movement_tracker.h
+  s_c57d0bb10d4472::t_38b33467321f0f 51-52,56,309
+mooncake-store-p2p/tests/client_rpc_service_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 15,30-32,34-35
+mooncake-store-p2p/tests/CMakeLists.txt
+  s_c57d0bb10d4472::t_38b33467321f0f 94-126,142,204-205
+mooncake-store-p2p/src/client/data_manager/transfer_coordinator.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,17,488
+mooncake-store-p2p/src/client/data_manager_types.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 5
+mooncake-store-p2p/include/client/client_rpc_service.h
+  s_c57d0bb10d4472::t_38b33467321f0f 17-18,25-26,63
+mooncake-store-p2p/include/client/data_manager/p2p_local_copy_engine.h
+  s_c57d0bb10d4472::t_38b33467321f0f 3,5-7,27-28,31,50,52,59-62,115
+mooncake-store-p2p/src/client/data_manager/event_center.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,11,345
+mooncake-store-p2p/src/client/p2p_real_client_main.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 80-82,107,162
+mooncake-store-p2p/tests/data_manager/eviction_policy_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,20,23,645
+mooncake-store-p2p/tests/data_manager/tier_graph_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 20,38-40,43,895
+mooncake-store-p2p/src/client/data_manager/lease_manager.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,8,296-297,479
+mooncake-store-p2p/tests/metadata_recovery_worker_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 26,76-79,121-125,128
+mooncake-store-p2p/tests/runtime_config_store_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 30-31
+mooncake-store-p2p/tests/data_manager/metrics_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,18,22,27-28,47,52,59,77,81,88,105,108-109,130,160,177-178,205,210,212-214,250-251,259-273,300-301,303-304,312,315,319,323,326,328-329,333,335-336,342,345,347,363
+mooncake-store-p2p/include/client/data_manager/frequency_tracker.h
+  s_c57d0bb10d4472::t_38b33467321f0f 45-46,50,198
+mooncake-store-p2p/tests/data_manager/config_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,24,27-29,31,33,47-48,53,55-74,78,85,88-128,130-153,160,167-168,198,205,236-237,257-264,271-272,280,285,289,293-300,306,310-323,357,359-372,378,385-386,421-422,426-427,430,432,435,444-445,452-453,475-476,483,493,519,542,548,567,579,591,596,599,601,604-605,616,619,623-624,634-638,652-653,660-661,671,674,681,688,695,705,738-739,750,753-754,756,760-763,765-769,778,802,804,812,823,825,832,834,849,851,856,889,900-901,904,906,912,926-927,930,932,938-939,965,971,976,978-979,993,999,1002,1004-1005,1013,1018,1021-1022,1028
+mooncake-store-p2p/include/client/data_manager/movement_consumers.h
+  s_c57d0bb10d4472::t_38b33467321f0f 30-35,38,89,94
+mooncake-store-p2p/CMakeLists.txt
+  s_c57d0bb10d4472::t_38b33467321f0f 64-65,68
+mooncake-store-p2p/src/client/data_manager/block.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,7,9,239
+mooncake-store-p2p/src/client/data_manager/copier.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,9,11,418
+mooncake-store-p2p/src/ha/metadata_recovery_worker.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 2
+mooncake-store-p2p/include/client/data_manager/copier.h
+  s_c57d0bb10d4472::t_38b33467321f0f 26-27,30,261-262,265,331
+mooncake-store-p2p/tests/data_manager/movement_tracker_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 12,28-30,33,661
+mooncake-store-p2p/tests/data_manager/lease_manager_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 30-35,39,431,554,680
+mooncake-store-p2p/include/client/data_manager/tiler_manager.h
+  s_c57d0bb10d4472::t_38b33467321f0f 30-35,38,53-54,65,225-227,260
+mooncake-store-p2p/tests/data_manager/block_index_failure_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 2-3,19-20,136,367
+mooncake-store-p2p/src/client/data_manager/tier_graph.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,8,187,195,456
+mooncake-store-p2p/tests/data_manager/replay_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1-3,10-11,19,22,36,39,89,101-109,132,139-140,142,145,178,264-266,271,281,283-284,286-290,294,302-303,305-306,308-311,315-316,318-319,321-322,325-326,329,332,337,339-340,343-344,347-348,366-367,369-372,376-377,380-381,389,392,397-398,404-405,408-409,412-413,418-419,422,425,428-429,432-433,435-436,438-439,442-443,445-446,449-450,452-453,455,458-459,473,476,480-481,485-516,519,523-526,530,543-545,560,565,570-575,578,581-583,588
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 2,579,583,864-867,869,930-931,2709
+mooncake-store-p2p/python/p2p_store_py.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1571,1611-1621,1704,1714
+mooncake-store-p2p/include/client/data_manager/lease_manager.h
+  s_c57d0bb10d4472::t_38b33467321f0f 4,20,41-42,46,208,232,271
+mooncake-store-p2p/src/client/data_manager/migration_engine.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,8,11,536
+mooncake-store-p2p/tests/data_manager/tiler_manager_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 21-24,27,94,198,504
+mooncake-store-p2p/tests/client_config_builder_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 224,320,322-329,396-397,400-402,436,458-460,499-500,510-511,520,561-562
+mooncake-store-p2p/tests/data_manager/data_manager_test_helper.h
+  s_c57d0bb10d4472::t_38b33467321f0f 1-34
+docs/source/design/data-manager.md
+  s_c57d0bb10d4472::t_38b33467321f0f 1,3,9-10,14,16-21,26,41,70,239,247-254,256-258
+mooncake-store-p2p/tests/data_manager_contract_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,24,60,73,76,92,95,101-102,112,115,121,191-192,197-212,240-241,243,253,263,265-266,272,314-317,325,337,355,377,392,407,419,436,448,463,492,524,565,591,609,629,651,665,678,690,704,715,726,732,745,776,793,814,844,867,882,895,922-923,935,940,965,985,1008,1018,1033,1042,1057,1067,1073,1087,1093,1110,1134,1140,1146,1159,1166,1176,1199,1213,1230,1245,1256,1268,1287,1321,1331,1357,1374,1392,1414,1433,1442,1462,1493,1519,1523-1525,1528,1579,1584,1592-1596,1602,1615-1616,1640,1651,1657-1658,1670-1671,1691,1697
+mooncake-store-p2p/src/client/data_manager/tiler_manager.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,8,155,308
+mooncake-store-p2p/include/client/data_manager/block.h
+  s_c57d0bb10d4472::t_38b33467321f0f 30,33,84-85,105,363
+mooncake-store-p2p/tests/data_manager/block_pool_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,10,28-29,32,93,96,328,430,1027,1258
+mooncake-store-p2p/src/client/data_manager/movement_tracker.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,8,10,471
+mooncake-store-p2p/src/client/data_manager/p2p_local_copy_engine.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,8,10,17-20,55,60,93,118,150,191,210,223,227
+scripts/e2e/python/test_hicache_storage_mooncake_backend.py
+  s_c57d0bb10d4472::t_38b33467321f0f 153
+mooncake-store-p2p/src/client/data_manager/evict_engine.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,9,204
+mooncake-store-p2p/src/client/data_manager/block_index.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,16,19,417
+mooncake-store-p2p/include/client/data_manager/event_center.h
+  s_c57d0bb10d4472::t_38b33467321f0f 36-39,42,401,488
+mooncake-store-p2p/tests/data_manager/block_index_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,19-21,24,588
+mooncake-store-p2p/include/client/data_manager/transfer_coordinator.h
+  s_c57d0bb10d4472::t_38b33467321f0f 41,132
+mooncake-store-p2p/include/client/data_manager/block_index.h
+  s_c57d0bb10d4472::t_38b33467321f0f 17-18,21-59,153
+mooncake-store-p2p/src/client/data_manager/movement.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,5,56
+mooncake-store-p2p/tests/data_manager/block_registry_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 11,32,615
+mooncake-store-p2p/tests/data_manager/review_regression_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 19,21,60,68,70-73,81,110,319-341,367-396,400
+mooncake-store-p2p/include/client/p2p_client_metric.h
+  s_c57d0bb10d4472::t_38b33467321f0f 190,193,323
+mooncake-store-p2p/tests/p2p_client_http_endpoints_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 48
+mooncake-store-p2p/include/client/data_manager/block_registry.h
+  s_c57d0bb10d4472::t_38b33467321f0f 41,281
+mooncake-store-p2p/tests/p2p_register_concurrency_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 61
+mooncake-store-p2p/src/client/data_manager/frequency_tracker.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 1,9,255,295
+mooncake-store-p2p/include/client/data_manager/movement.h
+  s_c57d0bb10d4472::t_38b33467321f0f 24-27,30,121
+mooncake-store-p2p/src/CMakeLists.txt
+  s_c57d0bb10d4472::t_38b33467321f0f 59-78
+mooncake-store-p2p/tests/peer_client_perf_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 23,41-43,476-479
+mooncake-store-p2p/conf/data_manager_full_example.json
+  s_c57d0bb10d4472::t_38b33467321f0f 1-123
+mooncake-store-p2p/tests/ha_integration_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 90,404,2556-2570,2572-2584,2588-2609,2611-2624
+mooncake-store-p2p/src/client/client_rpc_service.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 2
+mooncake-store-p2p/tests/data_manager/movement_consumers_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 3,5,19-21,24,114,588
+mooncake-store-p2p/include/client/data_manager/migration_engine.h
+  s_c57d0bb10d4472::t_38b33467321f0f 31-37,40,43,133-134,172,193,237
+mooncake-store-p2p/tests/client_http_metrics_test.cpp
+  s_c57d0bb10d4472::t_38b33467321f0f 105,123,143
+docs/source/index.md
+  s_c57d0bb10d4472::t_38b33467321f0f 225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8bce269b388db1a5843e76595b8876d215ee4549",
+  "prompts": {},
+  "sessions": {
+    "s_c57d0bb10d4472": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2874b-0b0f-7dc2-88b8-14380389062c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_38b33467321f0f": 10
+  }
+}
