@@ -1,0 +1,27 @@
+mooncake-store-p2p/tests/p2p_client_metrics_test.cpp
+  s_9717696ec932ea::t_941c6afe998f06 216-219
+mooncake-store-p2p/src/client/p2p_client_metric.cpp
+  s_9717696ec932ea::t_b837b9f2af5c6a 753
+mooncake-store-p2p/tests/client_http_metrics_test.cpp
+  s_9717696ec932ea::t_941c6afe998f06 312,352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f445c3aad95cf8882cdd41da427ec1f350f821c9",
+  "prompts": {},
+  "sessions": {
+    "s_9717696ec932ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28818-3ef5-77d2-aad5-90a897ca6b61",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_941c6afe998f06": 4,
+    "t_b837b9f2af5c6a": 4
+  }
+}
