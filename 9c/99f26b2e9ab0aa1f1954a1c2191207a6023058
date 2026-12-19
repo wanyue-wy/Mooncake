@@ -1,0 +1,77 @@
+mooncake-store-p2p/tests/ha_integration_test.cpp
+  s_4e9a9870c0a9df::t_32a5556a83e6b5 92,1105-1115,1616
+  s_c9a07103ad7163::t_3a4b74ccc61332 1116-1195,1579-1580,1594-1596,1660-1690,1700-1701,1719,1729
+mooncake-store-p2p/tests/p2p_client_metrics_test.cpp
+  s_4e9a9870c0a9df::t_f5bfa002759137 393-396,417-422,918-920,932-936
+  s_c9a07103ad7163::t_4faaf32ff1f674 163-178,937
+mooncake-store-p2p/include/client/p2p_client_metric.h
+  s_4e9a9870c0a9df::t_8700caf351ced3 307-315,317-318,321-327,332,348-350
+  s_6073a3f1b04385::t_404625ba3e8eb1 316,319-320
+mooncake-store-p2p/tests/p2p_client_integration_cross_process_test.cpp
+  s_4e9a9870c0a9df::t_4674367dae66c9 476-477,600-601,652,1044
+  s_4e9a9870c0a9df::t_829c20af916325 478-479,481-485,563-564,602-603,643-651,653-675,1045-1049
+  s_6073a3f1b04385::t_832007ad6fd714 494-497,506-507,531-533,541-543,554-558,580,587-589,593-595
+mooncake-store-p2p/tests/client_metrics_aggregator_test.cpp
+  s_4e9a9870c0a9df::t_aedbb8c3bb4b4e 214-216,218-221,236,241
+  s_4e9a9870c0a9df::t_f5bfa002759137 172-213,217,222-232,235,238-239
+  s_c9a07103ad7163::t_dce635f21b4513 233-234,237,240,242-253
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  s_4e9a9870c0a9df::t_8700caf351ced3 3440,3442,3445-3447,3449-3454,3524,3527-3529,3531-3536,3609,3611,3614-3616,3618-3622
+  s_6073a3f1b04385::t_93feeedf1a70e8 291-296
+mooncake-store-p2p/src/master/client_metrics_aggregator.cpp
+  s_4e9a9870c0a9df::t_15085b092456c3 113,150
+  s_6073a3f1b04385::t_92a0c42ca200c1 8,112,114-115,132-149,151-162,171
+mooncake-store-p2p/include/client/p2p_client_service.h
+  s_4e9a9870c0a9df::t_8700caf351ced3 279-281
+  s_6073a3f1b04385::t_abe8c245955ef1 282
+mooncake-store-p2p/include/client/heartbeat_type.h
+  s_6073a3f1b04385::t_b0d93809cbeea2 79-91,103-104,107
+mooncake-store-p2p/src/client/p2p_client_metric.cpp
+  s_6073a3f1b04385::t_0f2455ee9f6ded 780-782,793-794,858-860,867,882
+mooncake-store-p2p/src/master/p2p_master_metric_manager.cpp
+  s_6073a3f1b04385::t_25c168783c18ad 100,102,105,108,110,112
+mooncake-store-p2p/include/master/client_metrics_aggregator.h
+  s_4e9a9870c0a9df::t_bee64e9af409fa 16,50-53,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9c99f26b2e9ab0aa1f1954a1c2191207a6023058",
+  "prompts": {},
+  "sessions": {
+    "s_4e9a9870c0a9df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28818-37f1-7b03-9e1e-e52f857929a9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_6073a3f1b04385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28db4-6456-7962-b8b8-4ec766b639c5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_c9a07103ad7163": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28db4-66cd-7b42-aa35-2ecbd44f5c42",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_15085b092456c3": 12,
+    "t_32a5556a83e6b5": 12,
+    "t_4674367dae66c9": 12,
+    "t_829c20af916325": 12,
+    "t_8700caf351ced3": 10,
+    "t_aedbb8c3bb4b4e": 12,
+    "t_cdc6d64fb99606": 12,
+    "t_f5bfa002759137": 12
+  }
+}
