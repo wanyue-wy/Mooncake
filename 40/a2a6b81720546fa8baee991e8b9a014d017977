@@ -1,0 +1,48 @@
+mooncake-store-p2p/src/client/p2p_dummy_client.cpp
+  s_743689dff98c19::t_7f9ca676732e0e 247-253
+  s_743689dff98c19::t_66e99f38762c41 10,17,26-29,31-32,59-70,140-141,206,219,246,254-266,279,288-289,654-655,702-703
+mooncake-store-p2p/include/client/p2p_client_config.h
+  s_743689dff98c19::t_f29dc3717f6660 32-33
+  s_743689dff98c19::t_af26ec220f301f 31,34
+mooncake-store-p2p/include/client/p2p_dummy_client.h
+  s_743689dff98c19::t_7f9ca676732e0e 215
+  s_743689dff98c19::t_bc52235bd4430c 216-217
+mooncake-store-p2p/include/client/p2p_client_config_builder.h
+  s_addb22f65b93c7::t_91a030b56b39db 28-31,37
+mooncake-store-p2p/include/client/p2p_real_client.h
+  s_addb22f65b93c7::t_1661f9f8370bf8 341-342,511-512,566
+mooncake-store-p2p/python/p2p_store_py.cpp
+  s_addb22f65b93c7::t_fce973c8b8cd0e 969-970,979-980,989
+mooncake-store-p2p/src/client/p2p_real_client.cpp
+  s_addb22f65b93c7::t_3850bdfd07ee10 200-201,226-227,311-313,457-462,464-479,548-550
+mooncake-store-p2p/src/client/p2p_real_client_main.cpp
+  s_addb22f65b93c7::t_1226b142773ce6 46-49,191-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "40a2a6b81720546fa8baee991e8b9a014d017977",
+  "prompts": {},
+  "sessions": {
+    "s_743689dff98c19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29864-005b-7352-921d-8778febd5dde",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_addb22f65b93c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28ea1-9f20-74c3-ae66-d5f6d836dfcc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7f9ca676732e0e": 3,
+    "t_f29dc3717f6660": 3
+  }
+}
