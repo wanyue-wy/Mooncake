@@ -1,0 +1,57 @@
+mooncake-store-p2p/tests/data_manager/block_index_ordering_test.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 40-41,45,139-141,310,316,318,437,447,451
+  s_5dd69944672e0d::t_8086bf040e09ba 304-305
+mooncake-store-p2p/tests/p2p_client_integration_in_process_test.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 606-608,649-650
+mooncake-store-p2p/python/p2p_store_py.cpp
+  s_5dd69944672e0d::t_8086bf040e09ba 891
+  s_5dd69944672e0d::t_fb139323c1e673 890
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 434,453
+mooncake-store-p2p/src/client/p2p_uds_transport.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 63
+mooncake-store-p2p/tests/data_manager/p2p_local_copy_engine_test.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 358,516,616
+mooncake-store-p2p/tests/data_manager_contract_test.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 1282
+mooncake-store-p2p/tests/e2e/p2p_client_wrapper.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 95,107,118,125
+mooncake-store-p2p/src/client/data_manager/block_index.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 265
+mooncake-store-p2p/src/client/p2p_client_config_builder.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 12
+mooncake-store-p2p/src/config/hugepage_config.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 22,35
+mooncake-store-p2p/tests/ha_integration_test.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 76,1778
+mooncake-store-p2p/src/client/route_cache.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 383
+mooncake-store-p2p/include/client/route_cache.h
+  s_5dd69944672e0d::t_fb139323c1e673 219,228,241,256
+  s_5dd69944672e0d::t_8086bf040e09ba 253
+mooncake-store-p2p/tests/real_client_deployment_test.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 246,249
+mooncake-store-p2p/tests/p2p_master_service_test.cpp
+  s_5dd69944672e0d::t_fb139323c1e673 2214,2223,2241,2249
+  s_5dd69944672e0d::t_8086bf040e09ba 2204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2300c5a5a2a8acb552441a1396ef54d4c7c45cb3",
+  "prompts": {},
+  "sessions": {
+    "s_5dd69944672e0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7c9-4002-7732-9a56-611d5d8c97ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8086bf040e09ba": 15,
+    "t_fb139323c1e673": 15
+  }
+}
