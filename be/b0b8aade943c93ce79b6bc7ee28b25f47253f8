@@ -1,0 +1,21 @@
+AGENTS.md
+  s_5dd69944672e0d::t_9bf8c102739b11 143
+mooncake-store-p2p/AGENTS.md
+  s_5dd69944672e0d::t_485b9a3fcb20e8 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "beb0b8aade943c93ce79b6bc7ee28b25f47253f8",
+  "prompts": {},
+  "sessions": {
+    "s_5dd69944672e0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7c9-4002-7732-9a56-611d5d8c97ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
