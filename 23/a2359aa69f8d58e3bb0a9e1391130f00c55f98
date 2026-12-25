@@ -1,0 +1,53 @@
+mooncake-store-p2p/src/client/data_manager/block_index.cpp
+  s_09b7abaa03d7c8::t_f5d58570828d61 117,123,546-547,552-553
+  s_09b7abaa03d7c8::t_5452aca4700946 6
+  s_09b7abaa03d7c8::t_750f828f1e8e78 118-121,124-127,548-550,554-555
+mooncake-store-p2p/src/client/data_manager/block_pool.cpp
+  s_09b7abaa03d7c8::t_4be90cc25eede8 386
+  s_09b7abaa03d7c8::t_4849e179a64cda 388,402,405,813,816
+  s_09b7abaa03d7c8::t_750f828f1e8e78 785-787
+  s_09b7abaa03d7c8::t_7d0eb3ce9c16af 568-571,778-779
+  s_09b7abaa03d7c8::t_eac1067b8a33bc 389-390,406-407,817-818
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "23a2359aa69f8d58e3bb0a9e1391130f00c55f98",
+  "prompts": {},
+  "sessions": {
+    "s_09b7abaa03d7c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7e6-293f-7fb1-b08b-3cfb4f75b91c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04774c5f521bf2": 6,
+    "t_0fc09437ba5a1a": 6,
+    "t_233020020bade2": 8,
+    "t_4849e179a64cda": 9,
+    "t_4be90cc25eede8": 8,
+    "t_505e15a6d546d4": 6,
+    "t_5452aca4700946": 6,
+    "t_5bee991936a349": 8,
+    "t_5c211a08dc4ae3": 8,
+    "t_750f828f1e8e78": 6,
+    "t_7d0eb3ce9c16af": 6,
+    "t_8502ec7c773014": 6,
+    "t_8d445a01223344": 8,
+    "t_930b0bd574f8f4": 9,
+    "t_9aa96d0e351e03": 6,
+    "t_a42f9ed9367121": 8,
+    "t_b93e8240c13a0c": 8,
+    "t_c1123c5342d3d3": 9,
+    "t_d37051bcc4782f": 6,
+    "t_d5c1dc7214c5e4": 6,
+    "t_dc9dd9a276c370": 10,
+    "t_eac1067b8a33bc": 9,
+    "t_f5d58570828d61": 6,
+    "t_fa036addd91963": 6
+  }
+}
