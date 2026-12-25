@@ -1,0 +1,47 @@
+mooncake-store-p2p/src/master/p2p_master.cpp
+  s_09b7abaa03d7c8::t_f8e7ffc0e4f504 94
+  s_09b7abaa03d7c8::t_ef5cf6298eb318 73-76,831-832
+  s_09b7abaa03d7c8::t_24b61a9b2ee072 8,71-72,77-93,95-97,420,830,833
+  s_09b7abaa03d7c8::t_619aff138eae55 421-423
+mooncake-store-p2p/tests/redis_election_helper_test.cpp
+  s_09b7abaa03d7c8::t_f8e7ffc0e4f504 288,290
+  s_09b7abaa03d7c8::t_c752aeebbe6714 279-287,289,291-293
+mooncake-store-p2p/tests/ha/oplog/p2p_record_oplog_test.cpp
+  s_09b7abaa03d7c8::t_c752aeebbe6714 11,22,678-688,691-694
+  s_09b7abaa03d7c8::t_ef5cf6298eb318 689-690
+  s_09b7abaa03d7c8::t_27877b03dbd80a 695-696
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b1d7a52f6be766dd888be78d38eeef44ba638fbf",
+  "prompts": {},
+  "sessions": {
+    "s_09b7abaa03d7c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7e6-293f-7fb1-b08b-3cfb4f75b91c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03f25265132562": 19,
+    "t_1561c1032e03cd": 22,
+    "t_24b61a9b2ee072": 25,
+    "t_3645e300114546": 22,
+    "t_3d021dd0b0bd2f": 22,
+    "t_461c28a514c77f": 25,
+    "t_4653201d18327e": 21,
+    "t_619aff138eae55": 25,
+    "t_642ada15a3a531": 24,
+    "t_b58842e57fc942": 19,
+    "t_c752aeebbe6714": 25,
+    "t_e631083faaf652": 19,
+    "t_e90ba040cbfd46": 19,
+    "t_ef5cf6298eb318": 25,
+    "t_f131495b3b1348": 22,
+    "t_f8e7ffc0e4f504": 25
+  }
+}
