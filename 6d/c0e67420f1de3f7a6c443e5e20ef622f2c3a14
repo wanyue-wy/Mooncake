@@ -1,0 +1,28 @@
+mooncake-store-p2p/include/client/task_handle.h
+  s_09b7abaa03d7c8::t_2929a3814974f2 3,91-104
+mooncake-store-p2p/tests/data_manager/review_regression_test.cpp
+  s_09b7abaa03d7c8::t_ac0a63b7cf5c2d 280-281
+  s_09b7abaa03d7c8::t_2929a3814974f2 13,20,279,282-296
+  s_09b7abaa03d7c8::t_5edd26febd61cf 297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "6dc0e67420f1de3f7a6c443e5e20ef622f2c3a14",
+  "prompts": {},
+  "sessions": {
+    "s_09b7abaa03d7c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7e6-293f-7fb1-b08b-3cfb4f75b91c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2929a3814974f2": 16,
+    "t_ac0a63b7cf5c2d": 16,
+    "t_ca8db881d78eac": 16
+  }
+}
