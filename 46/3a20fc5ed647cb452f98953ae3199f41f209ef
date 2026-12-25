@@ -11,6 +11,8 @@ mooncake-store-p2p/src/client/data_manager.cpp
   s_09b7abaa03d7c8::t_3d2109f1bed401 9
 mooncake-store-p2p/tests/data_manager_contract_test.cpp
   s_09b7abaa03d7c8::t_3d2109f1bed401 26,1705,1742,1778,1785
+mooncake-store-p2p/tests/p2p_real_client_test.cpp
+  s_09b7abaa03d7c8::t_e66dab6f17c260 33,436
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -29,7 +31,9 @@ mooncake-store-p2p/tests/data_manager_contract_test.cpp
   },
   "trace_turns": {
     "t_14024971bace87": 17,
+    "t_193825c8f06d31": 32,
     "t_3d2109f1bed401": 17,
-    "t_764219566938bc": 17
+    "t_764219566938bc": 17,
+    "t_e66dab6f17c260": 32
   }
 }
