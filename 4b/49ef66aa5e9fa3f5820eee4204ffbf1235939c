@@ -1,0 +1,35 @@
+mooncake-store-p2p/tests/data_manager/drain_test_helper.h
+  s_09b7abaa03d7c8::t_14024971bace87 28-30
+  s_09b7abaa03d7c8::t_3d2109f1bed401 1-27,31-44
+mooncake-store-p2p/tests/data_manager/replay_test.cpp
+  s_09b7abaa03d7c8::t_3d2109f1bed401 22,178
+mooncake-store-p2p/tests/data_manager/data_manager_transfer_test.cpp
+  s_09b7abaa03d7c8::t_3d2109f1bed401 19,209
+mooncake-store-p2p/tests/data_manager/review_regression_test.cpp
+  s_09b7abaa03d7c8::t_3d2109f1bed401 21,119,129,141,152,177,188
+mooncake-store-p2p/src/client/data_manager.cpp
+  s_09b7abaa03d7c8::t_3d2109f1bed401 9
+mooncake-store-p2p/tests/data_manager_contract_test.cpp
+  s_09b7abaa03d7c8::t_3d2109f1bed401 24,1622,1659,1695,1702
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "4b49ef66aa5e9fa3f5820eee4204ffbf1235939c",
+  "prompts": {},
+  "sessions": {
+    "s_09b7abaa03d7c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7e6-293f-7fb1-b08b-3cfb4f75b91c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_14024971bace87": 17,
+    "t_3d2109f1bed401": 17,
+    "t_764219566938bc": 17
+  }
+}
