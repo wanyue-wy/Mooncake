@@ -1,0 +1,48 @@
+mooncake-store-p2p/src/client/p2p_client_service.cpp
+  s_09b7abaa03d7c8::t_c1986225d935f3 2731-2733
+  s_09b7abaa03d7c8::t_c75453e023a537 2982-2985,3003
+  s_09b7abaa03d7c8::t_ed6b92c7188b4f 2749-2750
+  s_09b7abaa03d7c8::t_4a744c74496b63 3044,3050-3052
+mooncake-store-p2p/src/client/client_rpc_service.cpp
+  s_09b7abaa03d7c8::t_c75453e023a537 129-131,133-135,448-455
+mooncake-store-p2p/AGENTS.md
+  s_09b7abaa03d7c8::t_4a744c74496b63 13,19
+  s_09b7abaa03d7c8::t_6858b5c2fee81c 14-16
+  s_09b7abaa03d7c8::t_c75453e023a537 17-18,20-22
+mooncake-store-p2p/src/client/p2p_real_client_main.cpp
+  s_09b7abaa03d7c8::t_c75453e023a537 194
+mooncake-store-p2p/src/master/p2p_master_client.cpp
+  s_09b7abaa03d7c8::t_c75453e023a537 367,376-380
+  s_09b7abaa03d7c8::t_eac6606e6835b4 368-369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "db8c2f19a2946d87de59bd8ec57b2599c3d354b2",
+  "prompts": {},
+  "sessions": {
+    "s_09b7abaa03d7c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7e6-293f-7fb1-b08b-3cfb4f75b91c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0353fc82d5f026": 29,
+    "t_050611b0ea5b47": 34,
+    "t_163db3c1bec4f9": 35,
+    "t_2ad1269ebb8018": 34,
+    "t_4a744c74496b63": 36,
+    "t_6858b5c2fee81c": 36,
+    "t_972bcdc4bd89f8": 37,
+    "t_9baea97f2cee04": 34,
+    "t_a156c9ad299ee5": 34,
+    "t_c1986225d935f3": 36,
+    "t_c75453e023a537": 34,
+    "t_c866880b76aa02": 34,
+    "t_ed6b92c7188b4f": 34
+  }
+}
