@@ -1,0 +1,107 @@
+docs/source/deployment/store-p2p/single-host.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-61
+docs/source/deployment/store-p2p/ha-recovery.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-84
+docs/source/design/store/store-p2p/client/data-manager-tiering.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-63
+docs/source/design/store/store-p2p/read-path.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-84
+docs/source/design/store/mooncake-store.md
+  s_0bc24acd711d8c::t_7fd4c97371601e 895
+docs/source/api-reference/http/index.md
+  s_0bc24acd711d8c::t_67bcca43e06ae9 8
+  s_0bc24acd711d8c::t_7fd4c97371601e 17
+docs/source/design/store/store-p2p/architecture.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-157
+docs/source/design/store/store-p2p/master-and-routing.md
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-177
+docs/source/deployment/store-p2p/standalone-recovery.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-77
+docs/source/design/store/store-p2p/node-lifecycle.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-99
+docs/source/design/store/store-p2p/master-node-health.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-96
+docs/source/index.md
+  s_0bc24acd711d8c::t_67bcca43e06ae9 90
+mooncake-store-p2p/tests/README.md
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-125,127-140,145-348
+  s_0bc24acd711d8c::t_3b8ddb28472b39 126,141-144
+docs/source/design/store/store-p2p/client/client-architecture.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-84
+docs/source/design/architecture.md
+  s_0bc24acd711d8c::t_7fd4c97371601e 70
+docs/source/api-reference/python/store-p2p.md
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-261,267-368,371-374,379-396,400-584,588-674
+  s_0bc24acd711d8c::t_3b8ddb28472b39 262-266,369-370,375-378,397-399,585-587
+docs/source/api-reference/cpp/store-p2p.md
+  s_0bc24acd711d8c::t_3b8ddb28472b39 226,1129,1241,1259-1270,1303
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-225,227-1128,1130-1240,1242-1258,1271-1302,1304-1605
+docs/source/deployment/store-p2p/index.md
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-609
+docs/source/getting_started/build.md
+  s_0bc24acd711d8c::t_b39f4db1f86014 272,299-329,335,655-656
+  s_0bc24acd711d8c::t_67bcca43e06ae9 330-334
+docs/source/design/store/store-p2p/master-routing.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-109
+docs/source/design/store/store-p2p/index.md
+  s_0bc24acd711d8c::t_3b8ddb28472b39 9-12,112
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-8,13-111,113-228
+docs/source/design/store/store-p2p/client/read-path.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-84
+docs/source/design/store/store-p2p/client/data-manager.md
+  s_0bc24acd711d8c::t_b8ec610deb760c 7,17,72-75,87,224,227-228,234-235
+  s_0bc24acd711d8c::t_f6ec6abf9ff7a7 254
+docs/source/deployment/store-p2p/configuration.md
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-33,35-314,329-573,582-688
+  s_0bc24acd711d8c::t_3b8ddb28472b39 34,574-581
+  s_0bc24acd711d8c::t_f6ec6abf9ff7a7 315-328
+docs/source/deployment/store-p2p/two-host.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-65
+docs/source/deployment/index.md
+  s_0bc24acd711d8c::t_67bcca43e06ae9 10
+  s_0bc24acd711d8c::t_7fd4c97371601e 23
+docs/source/api-reference/cpp/index.md
+  s_0bc24acd711d8c::t_67bcca43e06ae9 8
+  s_0bc24acd711d8c::t_7fd4c97371601e 17
+docs/source/design/store/store-p2p/client/data-manager-overview.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-73
+docs/source/design/store/store-p2p/client/write-path.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-100
+docs/source/design/store/store-p2p/tiered-storage.svg
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-101
+docs/source/api-reference/python/mooncake-store.md
+  s_0bc24acd711d8c::t_67bcca43e06ae9 37
+  s_0bc24acd711d8c::t_b39f4db1f86014 35-36,38-40
+docs/source/api-reference/python/index.md
+  s_0bc24acd711d8c::t_67bcca43e06ae9 6
+  s_0bc24acd711d8c::t_7fd4c97371601e 18
+docs/source/design/store/store-p2p/client/index.md
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-369
+docs/source/api-reference/http/store-p2p.md
+  s_0bc24acd711d8c::t_b8ec610deb760c 1-411,415-459,462-518,527-529,532-613,617-670
+  s_0bc24acd711d8c::t_3b8ddb28472b39 412-414,460-461,519-526,530-531,614-616
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6759c6a4b2cb48aa02e4c358f898df9471dd0d0c",
+  "prompts": {},
+  "sessions": {
+    "s_0bc24acd711d8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab3a-f3a9-7e53-a8ad-5abe5ffb25bb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3b8ddb28472b39": 7,
+    "t_67bcca43e06ae9": 8,
+    "t_7fd4c97371601e": 7,
+    "t_b39f4db1f86014": 8,
+    "t_b8ec610deb760c": 6,
+    "t_f6ec6abf9ff7a7": 13
+  }
+}
