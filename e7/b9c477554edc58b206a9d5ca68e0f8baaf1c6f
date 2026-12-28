@@ -1,0 +1,19 @@
+.github/CODEOWNERS
+  s_0312a57189909f::t_c199069a058eb3 18,47-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e7b9c477554edc58b206a9d5ca68e0f8baaf1c6f",
+  "prompts": {},
+  "sessions": {
+    "s_0312a57189909f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bbaf-65e7-7283-b332-521bafc7b4d9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}
