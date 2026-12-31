@@ -1,0 +1,24 @@
+mooncake-store-p2p/src/common/types.cpp
+  s_5bf155e07cac84::t_1daff431c61986 15,24,72-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "75d996c23f88a6d02d8dbe317e2269eb26d31443",
+  "prompts": {},
+  "sessions": {
+    "s_5bf155e07cac84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f8f-6527-7331-b8d0-d5498f3be779",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1daff431c61986": 20,
+    "t_250cd4330e65c0": 20,
+    "t_3cf50c7cbb81df": 20
+  }
+}

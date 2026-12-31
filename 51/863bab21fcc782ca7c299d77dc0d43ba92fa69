@@ -1,0 +1,35 @@
+mooncake-store-p2p/src/ha/redis_util.cpp
+  s_09b7abaa03d7c8::t_1713f8381d0957 113,116,127,170
+  s_09b7abaa03d7c8::t_747bfbe700145f 114-115,132-133
+  s_09b7abaa03d7c8::t_ffdaddf63df0df 8,128-131,134-135
+mooncake-store-p2p/tests/redis_election_helper_test.cpp
+  s_09b7abaa03d7c8::t_9b1bfbb9a0e437 889-893,896-898,900,902-903
+  s_09b7abaa03d7c8::t_a45207353ca72c 887-888
+  s_09b7abaa03d7c8::t_747bfbe700145f 894-895
+  s_09b7abaa03d7c8::t_99d2fb83280842 899,901
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "51863bab21fcc782ca7c299d77dc0d43ba92fa69",
+  "prompts": {},
+  "sessions": {
+    "s_09b7abaa03d7c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7e6-293f-7fb1-b08b-3cfb4f75b91c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1713f8381d0957": 15,
+    "t_5d37c0b5f732ee": 15,
+    "t_747bfbe700145f": 15,
+    "t_99d2fb83280842": 15,
+    "t_9b1bfbb9a0e437": 15,
+    "t_a45207353ca72c": 15,
+    "t_ffdaddf63df0df": 15
+  }
+}

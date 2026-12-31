@@ -1,0 +1,33 @@
+.github/workflows/ci.yml
+  s_5dd69944672e0d::t_fc72b65ea9a9bb 229,252
+  s_5dd69944672e0d::t_a0ad130329fa38 111-123,125,253-254
+scripts/ci/tests/test_p2p_naming.py
+  s_5dd69944672e0d::t_d2d23b65249cee 125,152,180,183-186,188-189,192,196,198
+  s_5dd69944672e0d::t_f6d12fda50348c 158-159,166-174,182,191,194,197
+  s_5dd69944672e0d::t_28b5fc0359547d 144,146
+  s_5dd69944672e0d::t_fc72b65ea9a9bb 3,10-12,126-130,153-157,160-165,175,177,181,187,190,193
+  s_5dd69944672e0d::t_9403a9b2f53ce0 195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b459b6f455336eb1836facd9be99456713c8dce8",
+  "prompts": {},
+  "sessions": {
+    "s_5dd69944672e0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7c9-4002-7732-9a56-611d5d8c97ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_28b5fc0359547d": 11,
+    "t_a0ad130329fa38": 11,
+    "t_d2d23b65249cee": 11,
+    "t_f6d12fda50348c": 11,
+    "t_fc72b65ea9a9bb": 11
+  }
+}

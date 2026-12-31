@@ -1,0 +1,23 @@
+mooncake-store-p2p/src/client/p2p_dummy_client.cpp
+  s_bf08c26c0bc3c3::t_ec99cfd0ba451c 505-515
+mooncake-store-p2p/tests/real_client_deployment_test.cpp
+  s_bf08c26c0bc3c3::t_5e72be02cf8587 1939-2055
+python/tests/store/p2p/dummy_client_integration.py
+  s_bf08c26c0bc3c3::t_1ba9bcb2ebe565 265-284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "60d266ae3359c9ef0a05bc1624df5393ea4ca079",
+  "prompts": {},
+  "sessions": {
+    "s_bf08c26c0bc3c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "s_bf08c26c0bc3c3",
+        "model": "unknown"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}

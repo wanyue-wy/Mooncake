@@ -1,0 +1,29 @@
+mooncake-store-p2p/src/client/data_manager.cpp
+  s_09b7abaa03d7c8::t_4f4976c2652185 157,159,176
+  s_09b7abaa03d7c8::t_fe397edc33dc95 156,158,175,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "d3183436177d9f4ac8705e3c560894afa172a8de",
+  "prompts": {},
+  "sessions": {
+    "s_09b7abaa03d7c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7e6-293f-7fb1-b08b-3cfb4f75b91c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1634fb5bb18c8a": 6,
+    "t_4f4976c2652185": 4,
+    "t_5a8a1704973b21": 4,
+    "t_895d7663731b55": 4,
+    "t_92e6b7f7f5134b": 6,
+    "t_a635e2d66fc96b": 4,
+    "t_fe397edc33dc95": 4
+  }
+}

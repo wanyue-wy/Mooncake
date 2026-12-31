@@ -1,0 +1,25 @@
+mooncake-store-p2p/AGENTS.md
+  s_09b7abaa03d7c8::t_fb9f233748fba5 7-11,16-20,29-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "017e1f013d74edc058e148cf376c44c679dbd737",
+  "prompts": {},
+  "sessions": {
+    "s_09b7abaa03d7c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7e6-293f-7fb1-b08b-3cfb4f75b91c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4dadd20428444d": 1,
+    "t_54137e6f6178f3": 2,
+    "t_9b1b99a8d62bf1": 1,
+    "t_fb9f233748fba5": 1
+  }
+}

@@ -1,0 +1,55 @@
+mooncake-store-p2p/tests/e2e/clientctl.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 19
+  s_8b6f4e0dba49f0::t_6ae99cd8c5dc3a 18
+mooncake-store-p2p/tests/ha/oplog/p2p_record_oplog_test.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 44-45,49-50,302-303,306
+mooncake-store-p2p/tests/e2e/e2e_utils.h
+  s_8b6f4e0dba49f0::t_6ae99cd8c5dc3a 11-13,15-16,18-22,24-25
+mooncake-store-p2p/tests/real_client_deployment_test.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 112-115,118,122,739-740,851,856,864-866,1074,1089,1148,1167-1168,1172,1174-1176,1722,1739,1743-1745,1749,1782-1783,1798,1890,1897,1902,2079,2255-2257
+mooncake-store-p2p/tests/offset_allocator_test.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 22,662,714-715,719,732,740,975,987,1019,1060
+scripts/ci/check_p2p_naming.py
+  s_8b6f4e0dba49f0::t_d5e796c5862da1 68-70,139-140,193-194
+mooncake-store-p2p/tests/heartbeat_dedicated_port_test.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 153,159,194,207
+mooncake-store-p2p/include/offset_allocator/offset_allocator.h
+  s_8b6f4e0dba49f0::t_3732b317342f5e 105-109
+mooncake-store-p2p/include/master/p2p_master_client.h
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 168,173,186,193,203,222,227,246,255,273,319,324
+mooncake-store-p2p/tests/ha_integration_test.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 242-243,250-252,254-255,258,266-267,276-277,279-281,283-284,286,295-309,330-331,338-339,835-836,848,857-858,975,1221,1225-1226,1232,1252,1278,1283,1296,1308,1331,1370,1374,1377-1378,1429,1461,1557,1581,1596,1612,1617-1619,1627,1632-1636,1638,1652,1656,1659,1663-1664,1668,1673,1675-1676,1684-1686,1725-1726,1913-1914,1920,1952-1953,1972-1973,1990-1991,2017,2024,2032,2043-2044,2046-2047,2059,2063,2143,2158,2187,2214,2217,2222,2226,2239,2738,2752,2765
+mooncake-store-p2p/tests/ha/oplog/p2p_hot_standby_service_test.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 220-221,248,267-269,594-595
+mooncake-store-p2p/src/ha/p2p_status_http_server.cpp
+  s_8b6f4e0dba49f0::t_3732b317342f5e 25-31
+mooncake-store-p2p/src/master/p2p_master_client.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 47,52,57,62,67,72,77,82,87,92,97,102,107,112,117,122,127,132,137,142,147,152
+mooncake-store-p2p/src/client/p2p_real_client.cpp
+  s_8b6f4e0dba49f0::t_6ae99cd8c5dc3a 270,274
+mooncake-store-p2p/tests/ha/oplog/oplog_manager_test.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 173-174,182-183,189,201
+mooncake-store-p2p/tests/e2e/redis_chaos_test.cpp
+  s_8b6f4e0dba49f0::t_6ae99cd8c5dc3a 43
+mooncake-store-p2p/tests/data_manager/replay_test.cpp
+  s_8b6f4e0dba49f0::t_834fcaa740ca25 186,188,338-339,352-354,377,398,404,417-418
+scripts/ci/tests/test_p2p_naming.py
+  s_8b6f4e0dba49f0::t_d5e796c5862da1 105-135,137,139
+  s_8b6f4e0dba49f0::t_1dc8c17c02d93d 136,138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0ebfec2b83830b3e39692d3035570b97e0384dc8",
+  "prompts": {},
+  "sessions": {
+    "s_8b6f4e0dba49f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bac6-b7bc-7b61-abe1-d01f84f5d2e0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  }
+}

@@ -1,0 +1,1353 @@
+docs/source/getting_started/supported-protocols.md
+  s_9ba6d79f4dae40::t_4894e200225735 44-47,95,97-100,103,105-108,157-160,699-702
+mooncake-store/tests/weight_management_rpc_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 33,36-37,58,281-335,499-668
+  s_9ba6d79f4dae40::t_734bc6f76e3510 669
+.github/workflows/release-npu.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 9-12,18,28,32,36,61-74,81-88,158-161,209-211,255-276
+mooncake-store/include/offload_read_executor_config.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-42
+mooncake-store/src/uring_file.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1052-1092,1133,1138,1140,1144-1145,1170-1171,1177,1179,1187-1189,1367,1369-1370,1374-1390,1392,1396-1403,1406,1409,1462-1463,1466,1469
+mooncake-store-rs/crates/mooncake-store-client/src/route_directory.rs
+  s_9ba6d79f4dae40::t_4894e200225735 5-7,9,20,31,33,36-65,158-171,180,209,221,261-264
+  s_9ba6d79f4dae40::t_0569d76a67845f 265
+mooncake-store-rs/crates/mooncake-store-py/src/python.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2280,2283-2284,2382,2390,3649,4800,4911
+mooncake-store-rs/crates/mooncake-store-client/src/client/migration/drain/tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-224
+mooncake-pg/src/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 99-121,125-126,158-182
+docs/source/performance/mooncake/tebench.md
+  s_9ba6d79f4dae40::t_4894e200225735 184,296-298,373-375,392-449,459-463,515-517,639-674,761-777,781-798,804
+mooncake-store/src/ha/oplog/ha_journal.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 5,111-115,209-225,250-263
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier_restore_state.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-3,6,13-16,26,49,57-58,60-61,90-92,113,123,131,150,162,181-184,193,201,214,222,238,288
+mooncake-store-rs/crates/mooncake-store-authority/src/traits.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-96
+mooncake-store-rs/crates/mooncake-store-client/src/observability/metadata.rs
+  s_9ba6d79f4dae40::t_4894e200225735 5-12,14,19-33,47,50,52,56-67,134-223,243,285-300,423-431
+  s_9ba6d79f4dae40::t_7deb465af8b44d 432
+docs/source/design/transfer-engine/transport/mnnvl_transport.md
+  s_9ba6d79f4dae40::t_4894e200225735 309-313
+mooncake-conductor/src/kvevent/event_manager.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1034-1044,1186-1192,1462,1466
+mooncake-store/src/dynamic_replication_controller.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 43-47,49-52
+mooncake-store/tests/session_tag_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 99,104,114-115
+mooncake-store-rs/crates/mooncake-store-lifecycle/src/registry.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-338
+mooncake-store/tests/eviction_index_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 37-38,87-95,153,189-363,736-745
+  s_9ba6d79f4dae40::t_984754b5b19190 746
+mooncake-store-rs/crates/mooncake-store-client/src/client/reclaim.rs
+  s_9ba6d79f4dae40::t_4894e200225735 13-24,28-30,33-35,48-69,112,136,145,179,196,205
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/backing.rs
+  s_9ba6d79f4dae40::t_4894e200225735 83
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/allocation_lifecycle_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 25
+docs/source/design/tent/slice-spraying.md
+  s_9ba6d79f4dae40::t_4894e200225735 238-243,453,482,500,576,583-589
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/kvcs/capi.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-2,10,12,14,17,19,42,45,69,78,87,104,120,129,156,192,219,227,254,268
+docs/source/design/tent/hp-tcp.md
+  s_9ba6d79f4dae40::t_4894e200225735 6,11-16
+mooncake-common/FindYLT.cmake
+  s_9ba6d79f4dae40::t_4894e200225735 5,12,47-49
+mooncake-store/src/master_store_backend.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 14-17
+mooncake-transfer-engine/tent/include/tent/runtime/slab.h
+  s_9ba6d79f4dae40::t_4894e200225735 18,103-107,122,124-159,161-163,198-222
+  s_9ba6d79f4dae40::t_55c6e517d8f437 223
+mooncake-store/tests/ha/master_service_ha_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 31-35,38,41,44-45,50-60,197-219,234-235,254,257,260,299-308,357,362-366,416-419,430-433,451,456-495,606,3142-3144,3332-3386,3457-3459,3468,3470,3479-3481,3494,3498,3506,4319,4472,4502-4508,4611-4613,4619,4623,4630-4673,4681-4710,4715-4729,4733-4734,4738-4739,4742-4745,4752-4763,4765-4808,4810-4820,4823-4826,4831-4832,4835-4838,4842-4875,4877-5148,5246-5415,6608,6670,9302-9305,9312,9315-9318,9326-9328,9330-9766,9805,10013,10262,10433-10841
+  s_9ba6d79f4dae40::t_a79eeaf5cc983d 10842
+mooncake-conductor/include/conductor/prefixindex/types.h
+  s_9ba6d79f4dae40::t_4894e200225735 4,86-87
+mooncake-store/include/client_session_registry.h
+  s_9ba6d79f4dae40::t_4894e200225735 146-148
+mooncake-transfer-engine/tent/include/tent/transport/fault_proxy/fault_proxy_transport.h
+  s_9ba6d79f4dae40::t_4894e200225735 74-86
+.github/workflows/ci.yml
+  s_9ba6d79f4dae40::t_4894e200225735 90,203
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier_storage_backend.rs
+  s_9ba6d79f4dae40::t_4894e200225735 61,468,477,501,507,514,539-542,547-556,843-850,855-858,863,865,875,1000,1005,1013,1019,1052,1061,1064,1069,1077-1078,1103,1111,1114,1127,1140,1148,1391,1454,1465
+mooncake-store-rs/crates/mooncake-store-client/src/client/remote/cold.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-154
+mooncake-store-rs/crates/mooncake-store-authority/Cargo.toml
+  s_9ba6d79f4dae40::t_4894e200225735 10
+mooncake-store-rs/crates/mooncake-store-client/src/observability/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 31,1354-1359
+mooncake-conductor/tests/fixtures/hash_golden_vectors_sha256.json
+  s_9ba6d79f4dae40::t_4894e200225735 551-764
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/kvcs/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 12-13
+docs/source/troubleshooting/troubleshooting.md
+  s_9ba6d79f4dae40::t_4894e200225735 52,70-73,75,87,89,156,286
+mooncake-store/benchmarks/storage_backend_bench.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 23,87,96,100,148-149,157-159,173-174,181-188,192-194,212-218,306-340,343-361,533,549-590,597-605,608-609,615-629,631-638,759-764,770-776,778-800,815-832,838-849,881,885-890,895,898-953,962,970-971,973-975,986-987,1028-1032,1047-1051,1057,1060,1083-1087,1110,1115-1116,1131-1133,1222-1306,1313-1337,1339-1348,1350-1354,1358-1364,1367,1379-1381,1388,1392-1399,1415-1438,1445-1447,1476-1479,1487-1499,1504-1505,1517-1534,1536,1548,1567-1614,1622,1631-1788,2103-2109,2134-2135,2145-2156,2206-2221,2224-2225,2229-2234,2239,2241-2252,2258,2262-2272,2274,2283-2297,2363-2367,2382-2383,2391,2394-2395,2412,2432-2442,2450,2453-2464,2471-2476,2483-2698,2715-2717,2733,2735-2737,2741,2761,2763,2778-2781,2784,2786,2788,2791-2795,2799,2803-2804,2807-2812,2814-2815,2824-2860,2864-2868,2902,2907-2909,2913,2937,2940-2946,2960,2972-2976,2991,2993-2994,2996-3000,3013,3020-3024,3177,3182-3226,3241-3243,3250,3270-3282,3284,3286,3289-3311,3317,3319,3330,3332-3335,3337,3339,3341-3348,3358-3359,3361-3389,3406-3410,3415,3417,3419-3420,3424-3437,3448-3497,3509-3514,3533-3557,3806-3808,3830-3831,3967-3972,4015-4021
+  s_9ba6d79f4dae40::t_924bacb1614a36 4022
+mooncake-store/tests/master_service_group_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 279-283,533
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/layout/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 7
+mooncake-transfer-engine/benchmark/bench_runner.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 22-23,112-171
+  s_9ba6d79f4dae40::t_3a5332c090647b 172-173
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/lib.rs
+  s_9ba6d79f4dae40::t_4894e200225735 16-114
+docs/source/design/mooncake-backend-pg.md
+  s_9ba6d79f4dae40::t_4894e200225735 571-573
+mooncake-store/tests/master_metrics_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 172,407,1023
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/managed.rs
+  s_9ba6d79f4dae40::t_4894e200225735 17
+mooncake-store/benchmarks/store_kv_bench.md
+  s_9ba6d79f4dae40::t_4894e200225735 210-221
+mooncake-common/include/environment_variables.h
+  s_9ba6d79f4dae40::t_4894e200225735 46,394-398,405
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/etcd_backend/cold_tier.rs
+  s_9ba6d79f4dae40::t_4894e200225735 24-33
+mooncake-store/src/ha/oplog/ordered_oplog_writer.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 170,204-215,248,344,348-349,374,689-693,725,731-755,793-807,856,860-865,911,959-964,969,979,981-982,984-988,997-1016,1027,1052-1054
+mooncake-store/tests/weight_reconciliation_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 31
+mooncake-transfer-engine/rust/README.md
+  s_9ba6d79f4dae40::t_4894e200225735 42-49
+mooncake-store/include/ha/oplog/oplog_types.h
+  s_9ba6d79f4dae40::t_4894e200225735 27,31-38,57-64
+  s_9ba6d79f4dae40::t_fb7e411405d5c2 65
+mooncake-pg/tests/test_pg_peer_copy.py
+  s_9ba6d79f4dae40::t_4894e200225735 240-271,866-870
+  s_9ba6d79f4dae40::t_b3fea09b473b86 871
+mooncake-transfer-engine/include/common/bounded_batch.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-53
+mooncake-transfer-engine/src/transport/kunpeng_transport/urma/mock_urma_init.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-13
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/background_eviction_alignment_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 45,55,65
+mooncake-transfer-engine/tent/include/tent/common/config.h
+  s_9ba6d79f4dae40::t_4894e200225735 18,33,250-255,290-315,342-343,355-357,382-394,409-421,427-457,465-469,476-478,483,485
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/offload_waves_alignment_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 285,297,357-359
+mooncake-pg/tests/test_pg_p2p.py
+  s_9ba6d79f4dae40::t_4894e200225735 14,17,442-449
+  s_9ba6d79f4dae40::t_81252e5ea7513a 450-451
+mooncake-store/include/storage_backend.h
+  s_9ba6d79f4dae40::t_4894e200225735 1272,1277-1279,1284-1285,1289-1290,1295,1314-1316,1318-1319,1569-1574,1604-1608
+mooncake-store-rs/crates/mooncake-store-route/src/policy.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-172
+mooncake-pg/include/p2p_proxy.h
+  s_9ba6d79f4dae40::t_4894e200225735 664-665,667
+mooncake-store-rs/crates/mooncake-store-client/src/client/helpers.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-11,13-18,20,23,29,36,54,63,80,84,88,100,105,113
+mooncake-ep/src/mooncake_ep_buffer.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 743,893
+mooncake-store/tests/ha/snapshot/batch_oplog/writer_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 466-469,1430-1431
+mooncake-store-rs/crates/mooncake-store-client/src/client/manifest_recovery.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-260
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/routing_prop.rs
+  s_9ba6d79f4dae40::t_4894e200225735 4-6,8,84,98,103,152,242,250,268,285,288,363,366,369
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/offload.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2-11,312,483-484,486-489,574,706-707,1473,1508,1544-1545,1575,1611-1612,1616-1617
+docs/source/deployment/store-rs/configuration.md
+  s_9ba6d79f4dae40::t_4894e200225735 133,171,173-175,180-190
+mooncake-store/tests/master_rpc_contract_isolation_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 175-178,216
+mooncake-store/tests/ha/standby/standby_metadata_store_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 41-59
+mooncake-store/tests/kvcs_manager_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 419-423,425
+mooncake-transfer-engine/benchmark/bench_config.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 22,24,283-306,364-403,429-478,584-588,591-594
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/control.rs
+  s_9ba6d79f4dae40::t_4894e200225735 89,93,137,143,184,190
+mooncake-store/src/ha/standby_metadata_store.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 385-400
+mooncake-store/benchmarks/store_kv_bench.py
+  s_9ba6d79f4dae40::t_4894e200225735 641,655,798-800,802,886-888,905-907,911,915-917
+mooncake-store/include/types.h
+  s_9ba6d79f4dae40::t_4894e200225735 117-119
+mooncake-store-rs/crates/mooncake-store-client/src/client/extent_store_io_worker.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-2,4,18-19,50-55,92,102-103,122,132,146-149,182,222-226,535-540,543-547,550,555-558,561-564,567-569,572-575,578-580,584-588,591,597,600-602,614,773,810,829-833,835-839,841-843,850,907,913-916,925,961-964,986,1092-1094,1158-1161,1173,1186,1191,1260-1261,1264,1266-1267,1273-1274,1277,1282,1291,1309,1587,1688-1693,1816,1917-1920,1922-1924,1926-1941,1989,2033,2040,2059,2125-2127,2215-2220,2234,2275,2320-2322,2334-2336,2338-2341,2455-2460,2464-2465,2495,2500-2502,2522,2635-2639,2673,2733,2739-2740,2924-2927,3094,3137,3156,3160-3162,3180,3186,3194,3381-3386,3401,3407,3412,3422,3432,3438,3441-3449,3451-3456,3461,3466,3471,3477,3486,3495-3497,3499-3500,3503-3506,3511,3516,3533,3544,3552,3662-3664,3723-3726,3840,3846,3853,3867
+mooncake-store-rs/crates/mooncake-store-client/src/client/local_dir_cold_backend.rs
+  s_9ba6d79f4dae40::t_4894e200225735 17,229,296,306,310,468,472-475,493-504,507-511,515,711,727,961,972,1514,1519
+mooncake-store/include/metadata/namespace.h
+  s_9ba6d79f4dae40::t_4894e200225735 29,171,190
+docs/source/performance/mooncake/storage-benchmark.md
+  s_9ba6d79f4dae40::t_4894e200225735 56
+mooncake-store/include/file_storage.h
+  s_9ba6d79f4dae40::t_4894e200225735 57-58,232-240,644,646-647
+mooncake-store/tests/local_ssd/local_ssd_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 398,401,403,405,407-409,412-413,422-427,437,442,446-509,513
+mooncake-pg/src/p2p_proxy.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 5,1637-1638,1647
+mooncake-pg/tests/pg_utils_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-117
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/redis_backend/route_store.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-663
+mooncake-transfer-engine/src/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 226-227
+mooncake-store/benchmarks/store_ranges_bench.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-208
+mooncake-store/src/storage/kvcs_manager.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 142,150,156-159
+mooncake-transfer-engine/rust/build.rs
+  s_9ba6d79f4dae40::t_4894e200225735 128,168-194,196,199-204,207-228,263-267,292-295,297-299,301,361-363,379
+docs/source/design/tent/qos.md
+  s_9ba6d79f4dae40::t_4894e200225735 121-125,130,141-142,175,194,352-358,373-377,396-400
+mooncake-store-rs/crates/mooncake-store-lifecycle/src/handoff.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3,7-31
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/device.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-3,8-10,12,16,18,64-76,100-101,104,147,152,418-420,740,750-760,762-803,805,868-870,873,882,891-893,896,906,913-915,918,928-934,1127-1131
+mooncake-pg/include/mooncake_worker.cuh
+  s_9ba6d79f4dae40::t_4894e200225735 345-346,367,370-372,385-390
+docs/source/api-reference/python/transfer-engine.md
+  s_9ba6d79f4dae40::t_4894e200225735 57-58,487,499-500,611,619-620,642,650,769,798,801,811,821,835-836,926
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier_types.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-9
+mooncake-transfer-engine/tent/include/tent/runtime/segment.h
+  s_9ba6d79f4dae40::t_4894e200225735 84-86
+mooncake-transfer-engine/src/transport/rdma_transport/rdma_endpoint.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 52,60,94,786-787,872,972,1061,1103,1107-1108,1154-1155,1168,1506-1509
+mooncake-store/tests/client_session_expiry_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 105-139
+mooncake-pg/src/mooncake_worker.cu
+  s_9ba6d79f4dae40::t_4894e200225735 96-137,145-150,159-160,166-168,207-208
+mooncake-conductor/tests/compute_hash_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 526-576
+mooncake-store/src/client_service.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 22,60,313-315,603-606,634-639,643-655,691,693-698,715,717-720,1180-1184,1378-1407,1472-1477,1493-1524,1531-1533,1556-1561,1644,1658-1662,2191,2268,4677-4680,4687-4727,4730-4735,4765,4776-4796,4807-4825,4859-4899,4901,4905-4934,4939,4943,4953-4967,4976,4983,5004-5010,5017-5029,5033-5041,5046,5053,5055-5093,5132-5144,5172,5181-5198,5204,5208-5209,5214-5216,5233-5243,5346-5365,5649-5661,5672-5674,5683-5708,5720,5728,5735,5743,5749-5752,5949-5955,6154-6170,6172,6203-6233,6241-6293,6319,6336-6339,7198,7261-7266,7522-7529,7558-7559,7617-7621,7685-7786,7791-7847,7850-7860,7862-7874
+mooncake-store-rs/crates/mooncake-store-client/src/client/allocator.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-94
+mooncake-ep/src/jit/elastic_dispatch_jit.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 16,18-21,33-34,46,59,91-96,101-103
+docs/source/design/store/ssd-offload.md
+  s_9ba6d79f4dae40::t_4894e200225735 155-164,198
+mooncake-store-rs/crates/mooncake-store-route/src/quota/cache.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-169
+mooncake-pg/torch/include/torch_gpu.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-134
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/target_selection.rs
+  s_9ba6d79f4dae40::t_4894e200225735 25,53,94,111-114,173,230
+mooncake-store-rs/crates/mooncake-store-peer-rpc/Cargo.toml
+  s_9ba6d79f4dae40::t_4894e200225735 13
+mooncake-pg/tests/pg_test_utils.py
+  s_9ba6d79f4dae40::t_4894e200225735 129-134,136-143,289-290,660-663,743-747
+mooncake-store-rs/crates/mooncake-store-client/tests/route_delete_marker_wire.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2-4
+mooncake-store-rs/crates/mooncake-store-authority/src/table/local.rs
+  s_9ba6d79f4dae40::t_4894e200225735 10-11,19-21,35,120,124,139-140,144,150,154,160,164,171,175,179,189,206,210,214,221,231,241,251,283,285,309-349,362,378,395,408,421,425,434,437,444,448,456-661,768,811,848-853,877-884,1149-1176,1339,1371-1372,1389,1411-1412,1893,1901,2134,2400,2407
+mooncake-conductor/src/kvevent/layout_event_handler.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 3-4,137-144
+docs/source/design/store/engram.md
+  s_9ba6d79f4dae40::t_4894e200225735 10-12,219,226,229-230
+mooncake-transfer-engine/benchmark/utils.h
+  s_9ba6d79f4dae40::t_4894e200225735 99-100,108,139-164,219-220,275-276
+docs/source/api-reference/cpp/tent.md
+  s_9ba6d79f4dae40::t_4894e200225735 32,40,78,91,297-299,310-313,400-464,509-512,526-530,542-556,569-575,680-687,735-767,796,807-817,833
+mooncake-store/tests/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 123-125,164-171,309,434,560-561,605-610,722-729
+mooncake-store/tests/master_rpc_contract_and_siblings_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 140-142
+mooncake-transfer-engine/tent/include/tent/runtime/platform.h
+  s_9ba6d79f4dae40::t_4894e200225735 83-84
+mooncake-store-rs/crates/mooncake-store-test-utils/src/metadata.rs
+  s_9ba6d79f4dae40::t_4894e200225735 7-12,16,68,73-75,78,86-123,398,407-410,412,428-463
+  s_9ba6d79f4dae40::t_0bad1db581c688 464
+mooncake-store-rs/Cargo.toml
+  s_9ba6d79f4dae40::t_4894e200225735 12
+mooncake-store-rs/crates/mooncake-store-client/src/client/extent_store_engine.rs
+  s_9ba6d79f4dae40::t_4894e200225735 10,461-474,477-480,485-491,494,1394,2223,3833,4913-4925,4966-4969,4982,5090-5091
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/cold_tier_restore_flow_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 135,260,289-292,313-316,334,362-365,446-449,480,568,611-614,866,1295-1298,1340-1343,1542-1628
+  s_9ba6d79f4dae40::t_d4454799c5ac88 1629
+mooncake-store/tests/ha/oplog/ha_journal_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 28,31,40,42-43,90-93,132,414,426-469
+  s_9ba6d79f4dae40::t_38c9a9c55a78cf 470-471
+mooncake-transfer-engine/benchmark/main.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 30,58-59,97-99,113-114,117-118,121,158-167,181-188,223,257,271,294,337-350,403-460,463-474,477,483-485,495-611,627-632,671,673-681
+mooncake-store-rs/crates/mooncake-store-client/src/client/runtime_write.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-26,68,77,119,134,174-182,186,207-209,213,274-282,306,322,532,546,588,756-758,798-800,999,1152-1182,1184-1213,1215,1217-1219,1221-1251,1253-1260,1262-1287,1308-1320,1325-1364,1366-1367,1369-1377,1379,1382-1384,1386-1397,1399-1416,1418-1428,1431-1435,1437-1526,1531-1584,1595-1613,1627-1633,1635-1651,1700,1702,1710-1712,1716-1719,1730,1746-1749,1751-1753,1778,1791-1793,1848-1851,1874
+mooncake-conductor/src/zmq/msg_decoder.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 119,150-173,224-230,232
+  s_9ba6d79f4dae40::t_c4a281fb6aa6c5 231
+mooncake-store/src/master_admin_service.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 330,342-348,438-439,442-443,586,588-615,621-623,630,635,914,936-937,941,945
+mooncake-transfer-engine/benchmark/bench_runner.h
+  s_9ba6d79f4dae40::t_4894e200225735 94-108,121-123,125,162
+mooncake-transfer-engine/example/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 20
+mooncake-store/src/config/egm_store_pool_config.h
+  s_9ba6d79f4dae40::t_4894e200225735 15-18,21-23
+mooncake-transfer-engine/src/transport/tcp_transport/tcp_transport_session_impl.h
+  s_9ba6d79f4dae40::t_4894e200225735 45-276,1267-1268,1272-1273,1287-1297,1313-1320,1347-1362,1378
+mooncake-store-rs/crates/mooncake-store-client/src/placement.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3-6,9,13,19-27,32,37,52-53,66-71,79-82,90-95,110-112,121-124,133-136,139-140,144,479-482,513-526,586,588-591
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/eviction.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2-3,100,284-285,287
+mooncake-store/src/kv_event/kv_event_publisher.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 7,9-14,17-25,27-29,88-89,91-98,100-116,118-142,144-160,162-169,171-173,175-213,215-216,219-225,229-241,244-252,256-264,267-278,280,284-292,294-320,322-324,327,330-346,348-358,360-411,413-414,416-419,421-422,424-427,429-445,447,450-480,482,484-487,489-493,495-497,499,501-639,643-644,646-656,658-694,696-699,701-708,710-721,723-733,735-742,744,747-751,753-760
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier_state.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-3,21,24,26,30,32-37,40,47,78,83,106,119,130-138,141-144,149,151,153,157-160,164-165,168-170,174-179,182-186,190-191,195-201,204-205,209,215,245,251-253,256-258,270,289-293,307,344,347-348,350,353-358,361-366,369-374,377-382,386-387,391-397,401-408,412-420,427,439-440,444-450,453-454,456,458-463,467,476-481,485-487,491-503,509,518-524,527-529,533-534,537-540,544-545,548,554-558,561-565,567-571,574,584,588,592,599,606,609-612,618,623,630,691,695,702,721-724,727-731,734-738,741,757-765,769-774,790,795,802,811,825,833,856,892,913-916,918-922,935-939
+mooncake-conductor/tests/event_manager_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 574-593,2252-2272,2469-2499,2994-3031
+  s_9ba6d79f4dae40::t_2691eefdb5088e 3032
+mooncake-store/tests/transfer_task_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 20-21,61-72,758-947
+  s_9ba6d79f4dae40::t_f9ef0defc41c4a 948
+mooncake-store-rs/crates/mooncake-store-authority/src/table/stored.rs
+  s_9ba6d79f4dae40::t_4894e200225735 226-235
+mooncake-store-rs/crates/mooncake-store-client/src/client/types.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-3,5,13-25,158,161,167,172,182-186
+mooncake-store-rs/crates/mooncake-store-route/src/mesh/read_repair.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3-4,35-37,54-55,171-182,185-190,239,244,254,262,274-279
+mooncake-transfer-engine/include/transport/rdma_transport/endpoint_store.h
+  s_9ba6d79f4dae40::t_4894e200225735 55-57,106-110,113-118,122-125,171-176,182-185
+mooncake-transfer-engine/benchmark/te_backend.h
+  s_9ba6d79f4dae40::t_4894e200225735 71
+mooncake-store-rs/crates/mooncake-store-lifecycle/src/lib.rs
+  s_9ba6d79f4dae40::t_4894e200225735 7-8,13-14,24-25
+mooncake-transfer-engine/include/transfer_metadata.h
+  s_9ba6d79f4dae40::t_4894e200225735 28,64-68,192-198,224-227,243-245,319,413-439,466-471,499-501
+mooncake-transfer-engine/src/transfer_metadata.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 27,30-31,36,183-193,240,288-290,395,452-489,1451-1497,1500-1522,1525-1526,1533-1564,1570-1714,1726,1746-1753,1778,1948-1949,1961-1962,2074-2082,2085,2090-2101,2103-2113,2116-2140,2142,2147-2150,2167
+mooncake-store/include/storage/dfs_manager.h
+  s_9ba6d79f4dae40::t_4894e200225735 45-46
+mooncake-pg/tests/test_pg_collectives.py
+  s_9ba6d79f4dae40::t_4894e200225735 1,15-17,712-714,720,723,744-915,982,984,986,989,994,997-999,1002-1006,1008,1011,1015,1026,1028,1034,1039,1168-1193,1202-1254,1256,1285-1326,1330,1335,1339-1340,1343-1345,1347-1350,1352-1357
+mooncake-transfer-engine/tent/include/tent/runtime/transport.h
+  s_9ba6d79f4dae40::t_4894e200225735 29,39-41,86-94,128-135
+  s_9ba6d79f4dae40::t_c937b5453939d2 136-137
+mooncake-store/include/rpc_service.h
+  s_9ba6d79f4dae40::t_4894e200225735 30-35,148-151,335-346
+mooncake-integration/transfer_engine/transfer_engine_py.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 29,1103,1269,1427-1433,1442,1683
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/route_migration_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 10,12-13,15,20,28,976,1182-1257,1320,1343-1344,1468,1491-1492,1623,1646,1765,1788,1845,1872,1887-1951,2017,2039,2072,2094-2095,2135,2224,2243,2273,2300,2448,2471-2472
+mooncake-store/tests/master_service_ssd_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 6,12-13,22-23,26,227,1001-1002,1026,1031,1033-1037,1046-1048,1054,1101-1798
+  s_9ba6d79f4dae40::t_3bc315cdebb951 1799
+mooncake-ep/src/mooncake_ep_kernel.cu
+  s_9ba6d79f4dae40::t_4894e200225735 172,176,274,311,315,320
+mooncake-pg/include/pg_gpu_api.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-13
+mooncake-pg/src/mooncake_worker_thread.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1,3,25-39,183-184,191-194,198-202,205-215,284,1090
+mooncake-store-rs/crates/mooncake-store-kvcs-sys/src/lib.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-26
+mooncake-pg/src/mooncake_worker_host.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 5,7,216,222-234,343-344,375-386,388-395,405,439,443-458,460,467-482,497-498,501-515
+mooncake-store/benchmarks/store_cluster_bench.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-292
+mooncake-store/src/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 48,636,746,801,853
+mooncake-store-rs/crates/mooncake-store-peer-rpc/proto/control_plane.proto
+  s_9ba6d79f4dae40::t_4894e200225735 20,27-30,95-97,108,395-402,484,506,512-547
+  s_9ba6d79f4dae40::t_6f625243fdac2a 548
+mooncake-transfer-engine/tent/include/tent/transport/rdma/params.h
+  s_9ba6d79f4dae40::t_4894e200225735 20,63-65,204
+mooncake-store-rs/crates/mooncake-store-client/src/client/migration/drain.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-332
+mooncake-store/src/common/client_buffer_allocation.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 135-142,195-196,198
+  s_9ba6d79f4dae40::t_2d2e92bc4ee795 197
+.github/workflows/pre-release.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 5-9,358-360,374
+mooncake-store/include/kv_event/kv_event_publisher.h
+  s_9ba6d79f4dae40::t_4894e200225735 3,5,7-8,12-14,18,20-25,29-30,32-42,46-53,55-59,72-96,99-108,111-115,118-129,134-137
+mooncake-store/tests/real_client_shutdown_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1,3-4,9-11,17-20,22,52-57,74-76,84-118,149-216,309-333,340,343-354,357-363,367-380,385,402,416,419-586,589-819,821-861,864-1733
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/backend.rs
+  s_9ba6d79f4dae40::t_4894e200225735 6,10,19-20,73-96,177,224
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/review_gc_starvation.rs
+  s_9ba6d79f4dae40::t_4894e200225735 86
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/runtime.rs
+  s_9ba6d79f4dae40::t_4894e200225735 9,11-12,14,22,26,45-48,140,159-160,209-213,232,241,244,639,1011-1015,1194,1200,1326,1334,1337,1366,1375,1403,1441,1691,1702,1730,1740
+mooncake-store-rs/crates/mooncake-store-rs-admin/Cargo.toml
+  s_9ba6d79f4dae40::t_4894e200225735 20
+mooncake-store/tests/weight_revision_lease_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 225-226
+docs/source/design/tent/metrics.md
+  s_9ba6d79f4dae40::t_4894e200225735 21,27-29,35-37,39,89,95,126-128,222-223,260,282,363,386-391,437,453-456,472-474
+mooncake-transfer-engine/tent/include/tent/runtime/transfer_engine_impl.h
+  s_9ba6d79f4dae40::t_4894e200225735 26,340-349,615-624,783-843
+mooncake-store-rs/crates/mooncake-store-route/Cargo.toml
+  s_9ba6d79f4dae40::t_4894e200225735 6-9,12,14,21-23
+  s_9ba6d79f4dae40::t_f8301cd3c43b82 24
+mooncake-pg/tests/transfer_fault_injection.py
+  s_9ba6d79f4dae40::t_4894e200225735 187-189,289-292
+mooncake-store-rs/crates/mooncake-store-route/src/util.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1
+mooncake-pg/src/xpu/pg_xpu_queue.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-76
+mooncake-store/benchmarks/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 1-8,28,54
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 19-23,30
+mooncake-store/conf/master.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 66-67
+mooncake-store-rs/crates/mooncake-store-client/src/client/remote/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-116
+mooncake-store-rs/crates/mooncake-store-rs-runtime/src/test_support.rs
+  s_9ba6d79f4dae40::t_4894e200225735 26-29,33,421-424,431,459,468,612-640,861-887
+  s_9ba6d79f4dae40::t_a4f9ff9c6b7af7 888-889
+docs/source/getting_started/build.md
+  s_9ba6d79f4dae40::t_4894e200225735 10,189-192,511-512
+mooncake-store/tests/storage_backend_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 7421-7441,7563-7624,7680-7716,7791-7813,7874-7888,8954-8997,9206-9299,9906-9981,11092-11247
+  s_9ba6d79f4dae40::t_1cca9e3e7cf713 11248
+docs/source/deployment/integrations/sglang/index.md
+  s_9ba6d79f4dae40::t_4894e200225735 3-5,49-56,64
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/extent_store_orphan_publication_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 216,294
+mooncake-conductor/src/prefixindex/prefix_indexer.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 7,228-302,304-328,330,337-381,383,385-392,394-398,402-423,425-426,431-455,458-462,465-469,472-476,478-479,482,484,488-521,525-531,534-563,619-620,675,798,809-821,823-825,848-853,865,871-873,890-892,895-912,927-929,931-933,938-941,960-961,967-971,980-984,986-990,1016-1017,1021-1025,1028-1032,1036-1040,1055-1056,1058-1060,1062-1064,1070-1076,1078-1092,1097-1099,1125-1127,1159-1161,1221,1224-1227,1231,1234-1247,1249-1251,1254-1261,1263-1264,1266-1275,1285-1310,1312-1328,1332-1358,1360-1368,1370-1397,1400-1401,1404-1406
+mooncake-store-rs/crates/mooncake-store-route/src/shim/operations.rs
+  s_9ba6d79f4dae40::t_4894e200225735 5-7,9-11,13,41-53,146,150-153,158-207,213,222,230,234-235,243,296-297,308-317,323-324
+mooncake-transfer-engine/benchmark/tests/tent_config_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 15,119-139,150,308-340,350,367
+mooncake-transfer-engine/src/transfer_metadata_plugin.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1070-1071,1079,1133-1138,1298-1299,1313-1315,1317-1319,1347-1349,1565-1567
+mooncake-transfer-engine/tent/include/tent/transport/fabric/fabric_transport.h
+  s_9ba6d79f4dae40::t_4894e200225735 52,69-70,141
+mooncake-pg/torch/src/mooncake_backend.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 2,90-91,412,415-418,451,539-541,546,550,574-579,582,611,754-755,757,762
+python/mooncake/compression/store_adapter.py
+  s_9ba6d79f4dae40::t_4894e200225735 1-13
+mooncake-store/include/metadata/object_route.h
+  s_9ba6d79f4dae40::t_4894e200225735 96-97,99-100,141-143
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/in_memory.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2,11,13-18,46,62,72,264-281,295-296,448-501,677-691,1331,1402-1404,1406-1408,1438-1439,1443-1446,1469-1491,1545,1547,1558-1559,1566,1572,2430,2558,2563,2575,2599
+mooncake-store-rs/crates/mooncake-store-route/src/mesh/registry.rs
+  s_9ba6d79f4dae40::t_4894e200225735 4,6,8,16,119,129,141,250-268,399,413-415
+mooncake-store/tests/embedded_master_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 127-128,136-137
+mooncake-store-rs/crates/mooncake-store-route/src/placement/replication.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-191
+mooncake-store/benchmarks/exists_evict_bench.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 199
+mooncake-transfer-engine/benchmark/te_backend.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 18,798-800,813-816,825,829-830,832
+mooncake-pg/tests/pg_xpu_runtime_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-517
+mooncake-store-rs/crates/mooncake-store-route/src/recovery_index.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-108
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/kvcs/executor.rs
+  s_9ba6d79f4dae40::t_4894e200225735 6,324,328
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/nof_runtime_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1,11-12,45,242,287-296,301-311,316,322-333,435-451,613-618,974,1067,1083,1131-1134,1182-1185,1211,1277,1292,1298,1302,1320-1325,1396,1398,1465-1468,1484-1486,1705,1769-1774,1802-1804,1807-1811,1815-1817,1841-1844
+mooncake-store/src/master_service.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 98-120,192-282,835-836,866-867,871,885-888,892-894,983-989,1128-1141,1184-1186,1192-1194,1196,1287,1292,1356-1542,1547-1566,1568-1571,1573-1578,1594-1605,2468-2469,2577,2587-2589,2592,2607-2608,2665-2669,2779,3010-3015,3026,3032-3036,3070-3071,3241-3254,3259-3263,3265-3266,3273-3274,3281-3282,3351,3366,3519-3523,4228,4320-4341,4348-4358,4360,4803-4809,5531-5559,5809,5829-5830,5835-5865,5953-5958,5981-5982,6023,6504-6506,6541,6559,6597-6598,6624-6625,6703-6704,6723-6724,6771-6774,6776-6777,6779,6781-6787,6803-6806,6858-6866,7029-7031,7033-7045,7047-7048,7050-7068,7070-7081,7083-7084,7090-7102,7104,7107-7120,7122-7123,7129-7130,7157-7162,7169-7179,7181-7187,7190,7194-7196,7203-7210,7304-7320,7484,7640-7641,7643-7644,7667-7671,7717-7718,7720,7750,7933-7934,7955-7958,9184-9187,9221-9223,9240,9253-9256,9305,9369,9380-9396,9436-9438,9440-9444,9477-9478,9784-9790,10321-10323,10378-10384,10498-10504,10937,11799,12573,12586,12589,13092,13117-13118,13122,13146,13153-13155
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/owner.rs
+  s_9ba6d79f4dae40::t_4894e200225735 6,11,17-18,20,32-33,67-68,190,193,216,221,225,254,262,459,534-540,548,610,661,754,756,758,760-762,765,786-800,802,1248,1259,1262,1291,1348,1427,1447-1449,1486,1528,1558
+mooncake-store-rs/crates/mooncake-store-lifecycle/Cargo.toml
+  s_9ba6d79f4dae40::t_4894e200225735 12-14
+mooncake-transfer-engine/tent/include/tent/metrics/config_loader.h
+  s_9ba6d79f4dae40::t_4894e200225735 27
+docs/source/design/tent/failover.md
+  s_9ba6d79f4dae40::t_4894e200225735 9,23,76,78,145,167,175,179-180
+mooncake-conductor/src/main.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 74,79
+mooncake-pg/torch/src/work_handles.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 2,53,55,57,290,319,326
+mooncake-store-rs/crates/mooncake-store-route/src/mesh/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 11,13
+docs/source/api-reference/cpp/transfer-engine.md
+  s_9ba6d79f4dae40::t_4894e200225735 85-86,131,133,135,400,416-417,426,466-468,470,475-476,577
+mooncake-store-rs/crates/mooncake-store-authority/src/table/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 9-10
+mooncake-store/tests/ha/oplog/mock_metadata_store.h
+  s_9ba6d79f4dae40::t_4894e200225735 108,209-221,230
+mooncake-pg/src/xpu/mooncake_worker_xpu.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-425
+mooncake-store/src/weight_metadata_store.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 203-204,227-241,254,263-265,296-300,799-803,926-927,964-971,989,991,1031-1034,1068-1070,1072-1075,1082-1083,1235-1236,1266-1269,1278-1279
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/etcd_backend/route_store.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-224
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/service.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-3,27,30,48,71-85,87-88,95,102,134-143,145-146,152,155,161-163,178,186,190,199-200,209-210,218,255,258-259,602-603,607,611-617,620,622-638,641-642,645-648,650-652,658-661,741-749,777-801,808,829,1128,1152,1572-1597,1869,1873,2159,2269-2270,2450-2452,2458-2539,2599-2601,2812,2871,2939,3095-3096,3428,3481,3528,3572,3577,3615,3663,3709,3821,3869,3915,3940,3996,4046,4051,4106
+docs/source/deployment/store-rs/testing.md
+  s_9ba6d79f4dae40::t_4894e200225735 468,669,690
+mooncake-store-rs/crates/mooncake-store-client/src/client/state_core.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-32,34,39,43,47,51,78,89,575-579,581-608,612-615,621-641,644-650,652-658,662-669,673-677,681-686,695-699,703-710,714,720,728-734,737-738,744-745,748-749,751-752,757,765,780-781,791,797,801,819,826,828,850,866,872,879,890,916,922-925,938,1063,1077,1094,1129,1140,1154,1168,1183,1195,1226,1304,1332,1391,1396-1398,1402,1408,1429,1442,1559,1583,1594,1607,1618,1687,1746,1752,1780,1790,1817-1820,1822,1826,1836,1889,1918-1924,1969,2030,2037,2043,2049,2063,2113,2124,2135,2147,2153,2162-2166,2169-2180,2184,2190-2194,2198-2203,2206-2209,2213,2219,2228,2237,2248-2250,2254-2258,2260-2265,2267,2271-2274,2278,2336-2343
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 11,22,43-44,57
+mooncake-store/tests/master_service_dfs_scenario_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 203,269,325-326,330
+mooncake-store-rs/crates/mooncake-store-route/src/mesh/local_authority.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3,5-6,14-16,108-123,129-131,146-155
+  s_9ba6d79f4dae40::t_d12ef4075644ae 156
+mooncake-transfer-engine/tent/include/tent/metrics/tent_metrics.h
+  s_9ba6d79f4dae40::t_4894e200225735 222-228
+mooncake-pg/src/xpu/pg_xpu_runtime.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-900
+mooncake-store-rs/crates/mooncake-store-route/src/mesh/selection.rs
+  s_9ba6d79f4dae40::t_4894e200225735 4-5
+mooncake-store/include/dynamic_replication_controller.h
+  s_9ba6d79f4dae40::t_4894e200225735 81-82
+mooncake-transfer-engine/benchmark/tent_backend.h
+  s_9ba6d79f4dae40::t_4894e200225735 154
+mooncake-store-rs/crates/mooncake-store-peer-rpc/src/server.rs
+  s_9ba6d79f4dae40::t_4894e200225735 5-6,20-40,182,192,212,223,311,386,396-402,404,418,503-615,690,703,755,815,898,960,989-1017,1041,1200,1265,1318,1784,1792-1796,1812-1843
+  s_9ba6d79f4dae40::t_8a99f73ab0a8d3 1844
+mooncake-store/tests/promotion_on_hit_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 524,546,603,615,764,836,1142,1262,1507,2097
+mooncake-store-rs/crates/mooncake-store-client/src/client/runtime_alloc.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-21,23,65,94,108,115,120-121,139,154,176,196,204-205,254,271,288,295,323,365,368,458,501-502,682-683,738,819,838,843,850,867,879,1000-1001,1009,1021-1022,1092,1102,1108,1114,1126,1183,1196-1216,1218-1227,1229-1236,1240-1248,1250,1276,1297,1300,1312-1315,1337-1340,1343-1347,1354,1380,1388
+mooncake-store/tests/master_admin_server_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 264,312,376,952,1370,1894-1974
+  s_9ba6d79f4dae40::t_c8e2a39ec61027 1975-1976
+mooncake-store-rs/crates/mooncake-store-client/src/client/state_adapters.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-26,31-32,77,88,111-127,235-242,246-248,379-384,430-436
+mooncake-store-rs/crates/mooncake-store-client/src/client/state_store.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-28,35-37,45-47,63,69,75,90-94,118,153,157,167,176,216,251,263,285,294,343,352,375,384,418,431,441,454,459-460,496,538,552,611,622,654,658,693,721,841,864,879,900,911-915,1201,1459-1462,1484,1552-1555,1561,1629,1781,1785,1867,1892,2311-2315,2357,2405,2421,2623,2628-2630,2634-2635,2734-2737,2790,2804,2867,2884,2901,2980,3147,3216,3218,3229,3257,3268,3381,3386,3390,3426,3467,3482-3484
+mooncake-store/benchmarks/batch_evict_bench.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 338,389
+mooncake-store/include/ha/oplog/ha_journal.h
+  s_9ba6d79f4dae40::t_4894e200225735 86,91-92,99-102,106,112-117
+mooncake-store/tests/master_service_config_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 270,273,276-301,348-365
+  s_9ba6d79f4dae40::t_4999b795c607f9 366-367
+mooncake-pg/src/device_comm/device_collective/algorithms/oneshot/one_shot_all_reduce.cu
+  s_9ba6d79f4dae40::t_4894e200225735 110-172,181,190-194,196,211,237-243,247-248
+mooncake-store-rs/crates/mooncake-store-route/src/control.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3,5-6,11,126-144,161-174,597-613,681-697
+  s_9ba6d79f4dae40::t_c67ad9d474ada3 698
+mooncake-store-rs/crates/mooncake-store-authority/src/protocol.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-210
+docs/source/design/tent/deadline-scheduling.md
+  s_9ba6d79f4dae40::t_4894e200225735 270-276,492,562-566,602-606
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/migration_gateway.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-327
+docs/source/design/transfer-engine/transfer-engine-bench-tuning.md
+  s_9ba6d79f4dae40::t_4894e200225735 16-17,27,45
+mooncake-transfer-engine/include/transfer_engine.h
+  s_9ba6d79f4dae40::t_4894e200225735 193-202,208-218,224-234
+  s_9ba6d79f4dae40::t_9f5ebcc92d6569 235
+mooncake-store/benchmarks/test_store_kv_bench.py
+  s_9ba6d79f4dae40::t_4894e200225735 195-251
+mooncake-store/tests/ha/oplog/oplog_applier_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 803,811,821,824-825,1008-1011,1013-1015,1554-1701
+  s_9ba6d79f4dae40::t_22e7c7dee1fb27 1702
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/store_client_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 22,24-25,28,180,188
+.github/workflows/nightly.yml
+  s_9ba6d79f4dae40::t_4894e200225735 137-138,239-248,254,256,397-399,428-429,434,747-749,778-781,786
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/cold_tier_restore_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 239,315,382,448,635,663,1030,1072,1119,1161,1183,1699,1741,1801,1843,1877,1913,1962,1983,2805,2928
+mooncake-store-rs/crates/mooncake-store-route/src/mesh/directory.rs
+  s_9ba6d79f4dae40::t_4894e200225735 8-10,12-14,17,25,32-34,41,44,48-50,52-53,55,59,68,99,185,196,224,280,732,736,1066,1100,1105-1107,1174,1178,1208,1626-1627,1751,1758,1819-1957,2021,2076-2078,2152-2155,2182-2185,2379,2381-2401,2404,2406-2418,2496-2503,2505-2506,2508-2510,2651-2653,2694-2697,2716,2718-2722,3740,3772,3832,3923,3985-3992,4144,4150,5819,5826,5839,5846-5849
+mooncake-transfer-engine/benchmark/tests/bench_config_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 17,24,39-99,217-222,238-282
+  s_9ba6d79f4dae40::t_5c75ad4863535b 283
+mooncake-transfer-engine/src/transfer_engine_impl.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 260
+mooncake-transfer-engine/src/transport/tcp_transport/tcp_transport.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 19-20,29,35,45,74-75,86,89-109,232-287,337-342,368-468,579-583,609-639,652-653,655-656,964-1006,1008-1010
+mooncake-store-rs/crates/mooncake-store-route/src/shim/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3,8,10,12-13,15
+mooncake-transfer-engine/benchmark/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 41,78,89,122
+docs/source/api-reference/python/mooncake-store.md
+  s_9ba6d79f4dae40::t_4894e200225735 645,666-696,857-884
+  s_9ba6d79f4dae40::t_54fa13f00fbf89 885
+mooncake-store/src/metadata/lease_eviction_index.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 8,224-225,275-276,284,286-287,450-453,477-520,522,526-527,556-557,560,562-563,574,578,603,605,854-855,900,902,988-989,1090,1096-1097,1099,1114,1119,1198,1201-1210,1215-1222
+mooncake-store/tests/ha/oplog/oplog_types_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 33-56,89-112
+  s_9ba6d79f4dae40::t_a601891ea7220d 113-114
+mooncake-transfer-engine/tent/include/tent/transport/rdma/cq.h
+  s_9ba6d79f4dae40::t_4894e200225735 43-44
+  s_9ba6d79f4dae40::t_7d42db97c9b939 42
+mooncake-store/include/replica.h
+  s_9ba6d79f4dae40::t_4894e200225735 27,161-162,187-188,209-213,258-260,289-294,306-309,373-380,483-506,677,680-682,685-694,792-798,944-959,981-1024,1031-1032,1275,1308-1318,1350-1352,1354,1356
+mooncake-store/include/master_admin_service.h
+  s_9ba6d79f4dae40::t_4894e200225735 6,52-53,69-70,151-152
+mooncake-store/src/client_session_registry.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 30-35,99-100,102-103
+mooncake-store/tests/replica_allocator_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 251-252
+mooncake-store/include/storage/kvcs_manager.h
+  s_9ba6d79f4dae40::t_4894e200225735 44-45
+mooncake-store/tests/weight_metadata_store_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 238,244-250,380,384-388,395,407,411-412,414,417-423,435-457,467-469,480-488,498-499,522-523,542-543,561-567,572-574,925-950
+  s_9ba6d79f4dae40::t_4bb363c8870ac9 951
+mooncake-store/include/master_client.h
+  s_9ba6d79f4dae40::t_4894e200225735 372-375,595-602
+mooncake-store/include/master_config.h
+  s_9ba6d79f4dae40::t_4894e200225735 127-128,152,230-232,297-298,321,367,420-421,440,486-487,649-650,672,704,764-765,786,822-823,911-912,934,970-971,1029-1030,1045,1056,1155-1160,1221-1225,1278-1282,1455-1456,1486,1518,1576-1577,1600,1636-1637,1708,1720,1733-1734,1791,1815,1870-1874,1945
+mooncake-store/tests/master_service/master_service_test_peer.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 12-16,84,93,97
+mooncake-store/include/metadata/namespace_observer.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-21
+docs/source/design/transfer-engine/completion-notification.md
+  s_9ba6d79f4dae40::t_4894e200225735 68-70,74-77
+docs/source/design/tent/transport-selector.md
+  s_9ba6d79f4dae40::t_4894e200225735 70-74,78-91,125,127-129,200-204,220,228,235-236,239-244,246-247
+mooncake-store-rs/crates/mooncake-store-client/Cargo.toml
+  s_9ba6d79f4dae40::t_4894e200225735 9-10,14
+mooncake-transfer-engine/tent/include/tent/runtime/segment_manager.h
+  s_9ba6d79f4dae40::t_4894e200225735 22,24,34,57-60,76-88,156-191,260-284,289-292,296,328-350,369
+.github/workflows/release-rocm.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 7-11,19,38,87-88,139-151,256,292,317-338
+mooncake-store-rs/crates/mooncake-store-client/src/client/extent_store_format.rs
+  s_9ba6d79f4dae40::t_4894e200225735 109,116
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/batch_put_status_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 9,20,401,416,429
+mooncake-integration/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 126-148,156,165,229-230,272-285,368-374,415-420,425-426,428
+  s_9ba6d79f4dae40::t_322ce103c9bf7a 427
+docs/source/deployment/store-rs/route-migration.md
+  s_9ba6d79f4dae40::t_4894e200225735 4,8,21-25,28-29,57,73-115,158,164,170,193,219
+mooncake-store/tests/offload_on_evict_async_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 620,1552
+mooncake-integration/store/store_py.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1504-1505,1508-1509,1521-1524,3182-3195
+  s_9ba6d79f4dae40::t_38d93a4b59e1b6 3196
+mooncake-store/include/local_ssd/mount_state.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-72
+mooncake-store/src/real_client.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 11-12,51,100-310,314-332,883-886,890-893,902,905,915,931-938,1301-1327,1357-1365,1397-1399,1401-1402,1464-1466,1473-1474,1508-1509,1545-1550,1611-1613,1641,1770-1776,1853-1864,1928-1931,1969-1985,1989-1990,2028-2031,2033-2054,2056,2060-2062,2355-2357,2361-2364,2380-2381,2398-2415,2417-2424,2462-2463,2474,2502-2503,4662-4666,4988,4996,5045,5101-5106,5109,5161,5379,5837-5847,6046,6058-6059,6107-6108,6111-6112,6146,6370-6375,6390-6391,6400-6429,6431,6433,6441-6443,6447,6451-6496,6498-6529,7341-7343,8858,10942-10945,11060-11063,11174-11177,11224-11227,11320-11322,11478-11483,11487-11491,11497,11503,11505,11507-11509,11518-11519,11528-11533,11543,11551,11553-11560,11569-11570,11574,11623-11631,11680-11692,11696-11697,11700-11765,11767-11770,11775,11777-11778,11810-11820,11823-11825,11827-11832,11834,11846,11850,11854,11857,11865,11876-11878,11971
+mooncake-store/tests/master_service_weight_management_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 7,654-759
+  s_9ba6d79f4dae40::t_59975e2e57fa17 760-761
+mooncake-store-rs/crates/mooncake-store-authority/src/publish.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-108
+mooncake-store-rs/crates/mooncake-store-client/src/client/health.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1,5-6,22,24,51,83
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/isolation_test_harness.rs
+  s_9ba6d79f4dae40::t_4894e200225735 27,31,38-40,48,58,96,180
+mooncake-store/src/weight_store_manager.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 260-262,278-279,283-285,342-348,548-550,565-567,569-570,572,576-578,582,630-634,637-640,642-643,682-683,784-790,1198-1205,1215-1216,1219-1220,1253-1256,1261,1263,1343-1346,1349,1351,1367-1372,1374-1401,1404-1407,1410-1447,1450-1485,1487-1606,1608-1609,1614-1617,1619-1629,1641-1642,1645-1647,1708-1934
+  s_9ba6d79f4dae40::t_01a594a78fc665 1935
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/namespace_adversarial.rs
+  s_9ba6d79f4dae40::t_4894e200225735 25
+mooncake-store-rs/crates/mooncake-store-core/src/route.rs
+  s_9ba6d79f4dae40::t_4894e200225735 122-151
+mooncake-conductor/tests/prefix_indexer_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 5,18,28,30,38,48,589-606,683-813,2144-2957
+  s_9ba6d79f4dae40::t_3495119dc719f5 2958
+mooncake-store-rs/crates/mooncake-store-rs-runtime/src/runtime.rs
+  s_9ba6d79f4dae40::t_4894e200225735 141-159
+mooncake-transfer-engine/benchmark/tests/stats_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 165-175
+mooncake-pg/tests/transfer_fault_preload.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 15,24-25,73-77,96-98,108-109,140-145,239-252,294-295,353-364
+  s_9ba6d79f4dae40::t_52223dccf10270 365
+mooncake-transfer-engine/tent/include/tent/common/types.h
+  s_9ba6d79f4dae40::t_4894e200225735 256-267
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/kvcs/capi_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1
+mooncake-store-rs/crates/mooncake-store-authority/tests/route_table.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-268
+mooncake-common/include/timer_scheduler.h
+  s_9ba6d79f4dae40::t_4894e200225735 80-84
+mooncake-store/include/transfer_task.h
+  s_9ba6d79f4dae40::t_4894e200225735 7,110-115,371,677-693,776,830-834
+  s_9ba6d79f4dae40::t_2d50f54817dcfc 835
+mooncake-store-rs/crates/mooncake-store-client/src/client/extent_store_io_worker_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1,3-56,58-78,80-134,136,138-142,144-156,158-169,171-199,201-221
+mooncake-store/src/file_storage.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 428-429,452-454,480,507-510,2112-2130,2808-2827,2835-2858
+  s_9ba6d79f4dae40::t_132c6760972e9f 2859-2860
+mooncake-transfer-engine/include/transport/rdma_transport/rdma_endpoint.h
+  s_9ba6d79f4dae40::t_4894e200225735 278-279,308
+python/mooncake/compression/providers/__init__.py
+  s_9ba6d79f4dae40::t_4894e200225735 1
+docs/source/getting_started/quick-start.md
+  s_9ba6d79f4dae40::t_4894e200225735 151
+mooncake-ep/include/mooncake_ep_configs.cuh
+  s_9ba6d79f4dae40::t_4894e200225735 65-68
+mooncake-store/tests/variadic_serialization_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 12,21-23,39,48,55
+docs/source/design/transfer-engine/adaptive-congestion-control-startup-config.md
+  s_9ba6d79f4dae40::t_4894e200225735 65-66,77-82
+mooncake-store/tests/kv_event_publisher_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 3-4,8,10,12,20,25-27,33-80,85-87,89-95,100-111,115-117,120-161,283-284,299-301,323,387,460,521,559,592,616,645,696,755,852,908,979,1067,1179,1212,1248,1256-1788
+  s_9ba6d79f4dae40::t_1bfe4ac94e4151 1789
+docs/source/deployment/integrations/sglang/engram.md
+  s_9ba6d79f4dae40::t_4894e200225735 1-136
+mooncake-store/tests/dynamic_replication_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 295,327,358,391
+mooncake-transfer-engine/include/transport/tcp_transport/tcp_transport.h
+  s_9ba6d79f4dae40::t_4894e200225735 57-61,224-226,368-369,377-378,395-396,425-426,466-470
+mooncake-conductor/tests/msg_decoder_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 8,822-827,876-957,1724-1794
+mooncake-pg/src/mooncake_communicator.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 5,691,695-711,716,718-723,810,1298-1309,1321-1322
+mooncake-transfer-engine/tent/include/tent/transport/rdma/endpoint_store.h
+  s_9ba6d79f4dae40::t_4894e200225735 20,22-23,25,27-30,41-66,84,88-90,119-123,125-126,160-164,166-167
+mooncake-pg/tests/test_pg_init_functional.py
+  s_9ba6d79f4dae40::t_4894e200225735 12,18,35-51,304-325
+  s_9ba6d79f4dae40::t_366bd806b04bec 326-327
+mooncake-store-rs/crates/mooncake-store-peer-rpc/src/client.rs
+  s_9ba6d79f4dae40::t_4894e200225735 11-29,170-182,554-558,561-562,567-568,593,1059-1230,1285-1302,2103-2158
+mooncake-pg/include/xpu/pg_xpu_runtime.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-191
+mooncake-transfer-engine/tent/config/transfer-engine.json
+  s_9ba6d79f4dae40::t_4894e200225735 16
+mooncake-store-rs/crates/mooncake-store-client/src/client/runtime_io.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-46,48,63,81,84,89-96,98-101,104,111-112,148,177,203-205,211,263-265,287,323-324,330-332,354,372,416,425,435,472,482,520,566,573-576,599,651,667-676,708-710,831,843-849,872,902-951,995,1005,1010-1016,1055,1236,1259,1339,1397,1437,1441,1449,1516,1577,1579,1581,1586-1611,1613,1619,1621-1623,1626,1696,1743-1745,1751-1752,1777,1824,1891,1931,2053,2095,2101,2183,2250,2256,2337,2495,2501,2507,2513,2532-2536,2543,2616,2759-2760,2817,2955,3264,3266-3267,3281-3283,3311,3356,3385,3390-3392,3423,3428,3448-3449,3455,3532,3608,3610-3612,3614-3616,3650,3655,3676,3747,3873,4169-4170,4194,4210-4213,4233-4238,4243-4245,4247-4248,4273,4277,4326,4377-4381,4408,4460,4614,4650,4738,4748-4751,4882-4887,4889-4894,5058-5063,5065-5070,5224-5229,5231-5236,5400,5512-5519,5524,5548-5549,5604-5607,5649
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/cold_tier_http.rs
+  s_9ba6d79f4dae40::t_4894e200225735 101-105,107
+mooncake-ep/include/jit/elastic_dispatch_jit.h
+  s_9ba6d79f4dae40::t_4894e200225735 15
+mooncake-store/include/eviction/local_disk_unit_policy.h
+  s_9ba6d79f4dae40::t_4894e200225735 28-31
+mooncake-store/include/master_rpc_contract.h
+  s_9ba6d79f4dae40::t_4894e200225735 128-131,283-294,503-506,536
+mooncake-store/tests/object_data_type_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 327
+mooncake-store/include/local_ssd/manager.h
+  s_9ba6d79f4dae40::t_4894e200225735 3,6,14,19-20,42-48,53-55,60-66,75-76
+mooncake-store/include/object_metadata.h
+  s_9ba6d79f4dae40::t_4894e200225735 177-178,657-660
+mooncake-store/tests/offload_read_executor_config_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-52
+mooncake-store-rs/crates/mooncake-store-authority/src/table/delete_marker.rs
+  s_9ba6d79f4dae40::t_4894e200225735 6-7,32
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/worker.rs
+  s_9ba6d79f4dae40::t_4894e200225735 7,74
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/metrics.rs
+  s_9ba6d79f4dae40::t_4894e200225735 4,13,16
+mooncake-store-rs/crates/mooncake-store-client/src/client/membership_sync.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-22,24,33,39,50,60-68,79,85,92,134,155,161,168,170-171,199-200,216,235,249,251-252,271-276,303,314-315,318,328-335,341,347,362,364,369,371
+mooncake-store/include/master_service.h
+  s_9ba6d79f4dae40::t_4894e200225735 135-183,220-235,569-570,591-594,1139-1141,1283,1285,1303,1440,1505,1553-1570,1582-1584,1587-1593,1744-1745,1859-1867,2008-2012,2276-2278,2280,2326,2351-2358,2624
+mooncake-store/tests/kv_event_publisher_batching_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 123,151,166,185,226,240,251
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/perf_invariant_helpers.rs
+  s_9ba6d79f4dae40::t_4894e200225735 13,41
+mooncake-store-rs/crates/mooncake-store-core/src/lib.rs
+  s_9ba6d79f4dae40::t_4894e200225735 9,11,38,40-42,51-52
+mooncake-store-rs/crates/mooncake-store-peer-rpc/src/lib.rs
+  s_9ba6d79f4dae40::t_4894e200225735 10-13,15,45-49,242-278,354-394
+mooncake-store-rs/crates/mooncake-store-rs-runtime/src/config.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-2,10-11,158,271-272,343
+mooncake-store-rs/crates/mooncake-store-route/src/readability.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-36
+mooncake-store/include/ha/standby_metadata_store.h
+  s_9ba6d79f4dae40::t_4894e200225735 90-92
+mooncake-store-rs/crates/mooncake-store-core/src/route_store.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-198
+docs/source/design/conductor/conductor-architecture-design.md
+  s_9ba6d79f4dae40::t_4894e200225735 112-121
+docs/source/design/store/store-rs/components.md
+  s_9ba6d79f4dae40::t_4894e200225735 10-14,16,39,43-64,68-75,91-107,127-133,138-140,142-145,148,152-154,156,158-171,243-246
+  s_9ba6d79f4dae40::t_93765100b21d3f 247
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/helpers.rs
+  s_9ba6d79f4dae40::t_4894e200225735 22,41,56,71,79,137,306,310,323,355,378
+mooncake-store-rs/crates/mooncake-store-core/src/traits.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3-11,13,109-127,162,168,177,187,198,238,243-252
+  s_9ba6d79f4dae40::t_635201a5a43671 253
+mooncake-store-rs/crates/mooncake-store-client/src/client/extent_store_recovery.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-3,133-135,153-155,167-169,291-293,302-306,325-327,335-336,356-359,377,394-396,437-438,440-442,446-448,451-453,463-464,483-486,510-512,526-527,534-535,569-572,590-592,634-635,656-657,675,696-699,702,763,767,834,844,860,862,975-977,980-982,1008-1010,1036-1045,1053-1057,1068-1072,1158-1166,1191,1202,1205-1210,1215,1259,1285-1288,1291-1294
+mooncake-store-rs/crates/mooncake-store-core/src/readable.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-115
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 4-6,9,50-55,57-61,64,66,68,72-73,76-82,84,88-89
+mooncake-store-rs/crates/mooncake-store-rs-runtime/src/dispatcher.rs
+  s_9ba6d79f4dae40::t_4894e200225735 509-511,519-521
+mooncake-transfer-engine/tent/include/tent/transport/shm/shm_transport.h
+  s_9ba6d79f4dae40::t_4894e200225735 20,113-120,122
+mooncake-conductor/tests/fixtures/generate_hash_golden_vectors.py
+  s_9ba6d79f4dae40::t_4894e200225735 3-4,25-31,89-91,94-100,278-354,423,510
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/redis_backend/cold_tier.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2-3,9,54
+mooncake-store/include/metadata/lease_eviction_index.h
+  s_9ba6d79f4dae40::t_4894e200225735 17-21,77-78,117-124
+docs/source/troubleshooting/error-code.md
+  s_9ba6d79f4dae40::t_4894e200225735 5,10-28
+mooncake-store/src/master.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 231-243,493-495,689-691,850-853,1094-1100,1439-1445,1739-1745,1783-1788,1902-1903,1911-1912,2054-2064,2070,2078,2080,2083,2085,2105-2107,2110-2112
+mooncake-store-rs/crates/mooncake-store-client/src/client/remote/allocator.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-160
+mooncake-transfer-engine/src/transport/kunpeng_transport/urma/urma_endpoint.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 89,237
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/cold_tier_service.rs
+  s_9ba6d79f4dae40::t_4894e200225735 20,62,113-115,117,446-448,452-472,475-480,482-483,485-544,549-569,571-588,590,593-604,606-622,624,626-633,635-672,685-687,691-698,701-722,725-748,750-759,762-797,799-808,814-816,819-875,883,885-894,907,909-944,946,948-962,964,966-985,988-995,997-1013,1015-1024,1026-1042,1045-1049,1052-1091
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/models.rs
+  s_9ba6d79f4dae40::t_4894e200225735 201-204,207,210,383-395
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/layout/value_chunk.rs
+  s_9ba6d79f4dae40::t_4894e200225735 11,18,39,43,65
+mooncake-store-rs/crates/mooncake-store-route/src/directory.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-667
+.github/workflows/_publish-prerelease-hardware.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 1-296
+mooncake-transfer-engine/benchmark/utils.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 49-50,64-74,102-104,210-211,219,317,332-333,498-499,504-506,518
+mooncake-store-rs/crates/mooncake-store-peer-rpc/src/cold_tier_server.rs
+  s_9ba6d79f4dae40::t_4894e200225735 13
+mooncake-store-rs/crates/mooncake-store-authority/src/table/gauges.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1,3
+.github/workflows/release-xpu.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 7-11,19,37,89,97-108,141-148,151,167-179,284,310-331
+mooncake-store-rs/crates/mooncake-store-route/src/shim/contracts.rs
+  s_9ba6d79f4dae40::t_4894e200225735 5,7-8,11-13,24-30,123-134,218-230,347
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/registry.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-120
+mooncake-transfer-engine/tent/include/tent/transport/fabric/fabric_context.h
+  s_9ba6d79f4dae40::t_4894e200225735 115,118-121,149-150
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/object.rs
+  s_9ba6d79f4dae40::t_4894e200225735 12,64
+mooncake-store/tests/piece_put_master_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 335,423
+mooncake-conductor/src/prefixindex/hash_strategy.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 58-61,73,173-175,211-214,234-237,468-473,506-526,568,592-593,628-630,650-656,980,988,994-996,1095-1096,1137,1157,1161,1178-1180,1197-1198,1204,1636-1637,1675-1677,1679
+mooncake-transfer-engine/tent/include/tent/transfer_engine.h
+  s_9ba6d79f4dae40::t_4894e200225735 132-134,141-142,342-353
+  s_9ba6d79f4dae40::t_56874d4524622d 354
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/in_memory/route_store.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-147
+mooncake-reshard/python/mooncake/reshard/kv_cache/_store/planner.py
+  s_9ba6d79f4dae40::t_4894e200225735 28-33,36-38
+mooncake-store-rs/crates/mooncake-store-authority/src/lib.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-4,6-7,9-11,13-15
+docs/source/deployment/store-rs/nof.md
+  s_9ba6d79f4dae40::t_4894e200225735 92-95,455-456
+mooncake-common/include/rpc_client_io_context.h
+  s_9ba6d79f4dae40::t_4894e200225735 79-83,101-106,112,115
+mooncake-transfer-engine/tent/include/tent/transport/rdma/endpoint.h
+  s_9ba6d79f4dae40::t_4894e200225735 349-352,406-407,410-412,414
+mooncake-store-rs/crates/mooncake-store-authority/src/types.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-70
+mooncake-store/include/ha/oplog/oplog_applier.h
+  s_9ba6d79f4dae40::t_4894e200225735 91
+mooncake-store-rs/crates/mooncake-store-route/tests/metadata_only.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-217
+mooncake-store/include/client_service.h
+  s_9ba6d79f4dae40::t_4894e200225735 9,39-40,48-50,176-179,191-192,334-336,342-344,578-594,603-604,621-628,688-695,1197-1198,1389-1410,1412-1414,1417-1421,1423,1434-1452
+mooncake-store/tests/master_service_evict_scenario_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 309-379,1037
+mooncake-transfer-engine/tent/include/tent/platform/ascend.h
+  s_9ba6d79f4dae40::t_4894e200225735 45-48
+mooncake-store-rs/crates/mooncake-store-authority/src/metrics.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3,13-19,44-47,49-50,53-67,69-73
+mooncake-store/tests/weight_group_lifecycle_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 44-49,61-80,99-100,103,107,117,1557-2623
+  s_9ba6d79f4dae40::t_df959963385a6e 2624
+.github/workflows/release-memfabric.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 7-11,15,21-28,31,35,51,75-87,241-262
+mooncake-store/benchmarks/store_owner_push_bench.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-259
+mooncake-store/include/weight_management.h
+  s_9ba6d79f4dae40::t_4894e200225735 11,596-665
+  s_9ba6d79f4dae40::t_24287866e401b8 666
+mooncake-store/benchmarks/test_storage_backend_bench.py
+  s_9ba6d79f4dae40::t_4894e200225735 5,10,114-118,181,288-776
+  s_9ba6d79f4dae40::t_21a1ec136a172f 777
+mooncake-store-rs/crates/mooncake-store-client/src/client/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1,9-33,36-41,43,46-47,49-50,52-54,56,58-64,66,68,105-111,114-196,216-217,222-226,228-230,255,307
+mooncake-transfer-engine/benchmark/tests/bench_runner_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 19,47,66-114,212-224
+  s_9ba6d79f4dae40::t_c858815cf6c66e 225
+mooncake-transfer-engine/tent/include/tent/transport/rdma/quota.h
+  s_9ba6d79f4dae40::t_4894e200225735 270-283,315-316
+mooncake-conductor/include/conductor/prefixindex/hash_strategy.h
+  s_9ba6d79f4dae40::t_4894e200225735 89-90
+mooncake-store-rs/crates/mooncake-store-client/benches/multi_tenant_perf.rs
+  s_9ba6d79f4dae40::t_4894e200225735 88,116,135
+mooncake-store-rs/crates/mooncake-store-peer-rpc/src/tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 31-34,36,513-519,710-737,804,893-899,1082-1109,1158,1246-1252,1442-1480,1529,2815,2819,3025,3391,3959-3987
+  s_9ba6d79f4dae40::t_e7d92a5e0fc41e 3988
+docs/source/api-reference/rust/transfer-engine.md
+  s_9ba6d79f4dae40::t_4894e200225735 93,116
+docs/source/design/transfer-engine/index.md
+  s_9ba6d79f4dae40::t_4894e200225735 60,79,108,139,158,215,231-232,241,458,481,504,513-514,543,553,563-564
+mooncake-pg/src/device_comm/device_collective/algorithms/twoshot/two_shot_all_reduce.cu
+  s_9ba6d79f4dae40::t_4894e200225735 107-129,141-172,184-200
+mooncake-store-rs/crates/mooncake-store-route/src/reporting.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-581
+mooncake-store/tests/master_service_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 32,195-197,219-220,225-226,228-229,235-236,370,373,411,1256-1335,1826,1935,1994,3237,3701,4714,5035,5223,5612,5669,5796,5898,5935,5969,6019,6059,6105,6239,6338,6879-6889,6897,7078,7119,7164-7194,7197-7198,7202
+scripts/e2e/python/verify_xpu_ci.py
+  s_9ba6d79f4dae40::t_8f77086f273d73 98,178-227
+  s_58720eb753e535::t_46d005cb2d2635 228-229
+mooncake-store/include/gather_read.h
+  s_9ba6d79f4dae40::t_4894e200225735 8,17-18,67-68,156-165,192,195,219-243,292-296,305-307
+mooncake-integration/tests/test_batch_status_timeout_boundary.py
+  s_9ba6d79f4dae40::t_4894e200225735 1-65
+mooncake-transfer-engine/benchmark/bench_config.h
+  s_9ba6d79f4dae40::t_4894e200225735 19,90-92,96
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/shutdown.rs
+  s_9ba6d79f4dae40::t_4894e200225735 160
+mooncake-conductor/tests/python/test_client_e2e.py
+  s_9ba6d79f4dae40::t_4894e200225735 53-56,63-64,144-199
+  s_9ba6d79f4dae40::t_fd374308e58ade 200-201
+mooncake-store/include/metadata_store.h
+  s_9ba6d79f4dae40::t_4894e200225735 246-248
+mooncake-pg/src/control_plane/link_manager.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 5,10,18
+mooncake-ep/tests/test_elastic_expanded_combine.py
+  s_9ba6d79f4dae40::t_4894e200225735 11-13,17-18,39,43,50,54
+mooncake-store/tests/gather_read_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 19,46-48,644-667,699-765,956-1030
+  s_9ba6d79f4dae40::t_9b8583f161e5c4 1031
+docs/source/api-reference/python/ep-backend.md
+  s_9ba6d79f4dae40::t_4894e200225735 53-77,119-126
+  s_9ba6d79f4dae40::t_eacea88b928091 127-128
+mooncake-pg/include/pg_utils.h
+  s_9ba6d79f4dae40::t_4894e200225735 66-74,107-108,123-124,150-160,223-224
+  s_9ba6d79f4dae40::t_e5f6ee994e101b 65
+mooncake-store/tests/prefetch_task_master_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 432,476
+docs/source/deployment/ssd/ssd-offload.md
+  s_9ba6d79f4dae40::t_4894e200225735 241,371-379,727-739,743-763,766-770
+mooncake-pg/include/mooncake_worker_kernels.cuh
+  s_9ba6d79f4dae40::t_4894e200225735 4,136-145
+  s_9ba6d79f4dae40::t_339ec14f08cb0f 146-147
+mooncake-conductor/src/prefixindex/hybrid_index.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 9-10,255-258,261-264,277-330,332,334,337-348,350-359,361-370,373-446,449-522,524,526-566,569-591,593,596-609,611-618,623,625,627-629
+docs/source/design/store/store-rs/features.md
+  s_9ba6d79f4dae40::t_4894e200225735 191-199
+mooncake-store/tests/master_service_restore_lifecycle_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1,4-7,9-12,22-23,34-89,92,129,131-138,141,151-154,158-160,162,167,170,181-183,185,192-194,197,202-203,208,212-217,221-224,245-248,251,257-258,267-268,270-272,278-282,301,308-444,446
+mooncake-store-rs/crates/mooncake-store-client/src/client/extent_store_recovery_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-9,11-30,32-64,66-129,131-279,282-301,303-322,324-327,329,331-345,347-356,358-359,362-363,365-391,393-394,396-405,409-436,438-462,464-485,487-488,490-497,499-500,502,505-525,527-554,556,559,561-575,577,579-580,583-611,613-647,649-671,673-700,702-745,747-753,755-757,759-817
+mooncake-store-rs/crates/mooncake-store-kvcs-sys/build.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-129
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/store_backend.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1,8-34,40-46,50-51,67-68
+mooncake-conductor/tests/fixtures/hash_golden_vectors.json
+  s_9ba6d79f4dae40::t_4894e200225735 248-379
+mooncake-store-rs/crates/mooncake-store-client/src/client/runtime_core.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-26,46,57,73,107,114,116-119,124,128,148-149,165,170,180-182,190-192,225-227,268,274,327-328,359-361,378,398-399,402-403,406,409,415,438,441,457-460,467,469-470,480,501,505,509-512,537,556-559,569,579-582,586,618,637,665,732,748,757-758,824-826,838,842-846,849,855-857,881,899,910,965,977,1191,1321,1354,1364-1367,1373,1384
+mooncake-store/include/weight_metadata_store.h
+  s_9ba6d79f4dae40::t_4894e200225735 94-95
+mooncake-store/src/config/egm_store_pool_config.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 6,28-29,38-42,46,53-77
+mooncake-store-rs/crates/mooncake-store-client/src/client/state_store/tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-1152
+mooncake-reshard/tests/kv_cache/test_store_planner.py
+  s_9ba6d79f4dae40::t_4894e200225735 2,13,93-115
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/cleanup.rs
+  s_9ba6d79f4dae40::t_4894e200225735 20-137,158,179,209,305,335,377,735,823-824,998,1036-1037,1237,1247-1250,1288,1297,1334-1335,1348-1349,1720-1723,1756,1763,1768-1769,1794-1795,1813,1815,1818
+mooncake-store/include/real_client.h
+  s_9ba6d79f4dae40::t_4894e200225735 1133,1571-1578,1584-1595,1726-1733,1735
+mooncake-store/src/storage/dfs_manager.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 110,118,124-127
+mooncake-store/include/rpc_types.h
+  s_9ba6d79f4dae40::t_4894e200225735 95-101
+mooncake-store/include/ha/oplog/ordered_oplog_writer.h
+  s_9ba6d79f4dae40::t_4894e200225735 127-129,138-147
+mooncake-store-rs/crates/mooncake-store-client/src/client/facade.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-31,69-72,223,262,264-266,276,285-288,300,316-335,391-394,400,417-425,428,431-440,447-448,453,467-468,488,493-496,500,503-505,511,515-516,525,531-535,546-549,614-616,662-664,686-689,695-699,714-718,1052,1085,1094-1096,1183,1208-1209,1219-1221,1243-1244,1301-1303,1308-1310,1336,1350,1437,1527,1548-1550,1562-1565,1582-1588,1608-1611,1746-1749,1758-1762,1782-1783,2026-2028,2089-2091,2201-2204,2217-2220,2297-2299,2301-2304,2441,2451-2460,2495-2498,2503-2506,2534,2555,2575,2602,2612-2613,2616,2629,2732,2751,2757-2758,2767-2768
+mooncake-store-rs/crates/mooncake-store-route/src/placement.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-514
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/migration_fixture.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-265
+.github/workflows/_build-wheel.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 39-41,43
+docs/source/conf.py
+  s_9ba6d79f4dae40::t_4894e200225735 300-301
+mooncake-store-rs/crates/mooncake-store-authority/src/reconcile.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-712
+mooncake-store/tests/master_service/dsl/scenario.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 422-425,467-470,2164-2168
+  s_9ba6d79f4dae40::t_bf97506d3f6bfc 2169
+docs/source/api-reference/http/store-rs-admin.md
+  s_9ba6d79f4dae40::t_4894e200225735 16,18,30,46,53,57-61,63,65-69,71-81,112-139
+mooncake-store/tests/evictor_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 780-781,785-786,817-829
+  s_9ba6d79f4dae40::t_ffd8ebb735feb3 830-837
+mooncake-pg/tests/reduce_kernel_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-222
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/cold_tier_service_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 43,114,179-180,214,267-268,292,314-315,335-346,356-363,368,386-387,392,402-423,432,438,471,500,552-554,556,566,586-587,590,594,598,602-603,627-628,818,1051-1057,1063-1213
+mooncake-store-rs/crates/mooncake-store-lifecycle/src/reachability.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-98
+mooncake-conductor/include/conductor/prefixindex/prefix_indexer.h
+  s_9ba6d79f4dae40::t_4894e200225735 3,22,34-151,153-156,167-223,238,244-248,255-264,277-279,282-288,378-388
+docs/source/design/transfer-engine/task-congestion-status-api.md
+  s_9ba6d79f4dae40::t_4894e200225735 33-36
+docs/source/design/store/store-rs/architecture.md
+  s_9ba6d79f4dae40::t_4894e200225735 10,27-29,31-32,41-48,51-68,72,83-141,146,158,171-245,265-273,275-279,284,300-302,558-578,595-597,599-602,604-606,718-721
+mooncake-conductor/include/conductor/zmq/event_type.h
+  s_9ba6d79f4dae40::t_4894e200225735 3,31-33
+mooncake-common/src/timer_scheduler.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 42,51,134,137-139,146,277-299,306,363,379,402-405
+  s_9ba6d79f4dae40::t_90b8ed8f01b448 406
+mooncake-store-rs/crates/mooncake-store-client/src/client/builder.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-12,15-17,20-22,25-27,31-36,65-66,100-134,136-138,206-207,376,387-394,412-413,454,463-482,503-504,506-507,512-513,515-516,527-528,543-549,574,579,584,589-590,654,663,701-723,735,738-744,749-753,761-762,764,769,771-786,789-791,795-798,800,811-817,820-821,824,841-845,847-849,870-872,874,926,930,947,968,1004
+mooncake-store-rs/crates/mooncake-store-client/src/client/migration/executor.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-342
+mooncake-store-rs/crates/mooncake-store-client/src/client/remote/reporting.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-28
+mooncake-store-rs/crates/mooncake-store-client/src/client/deletion.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-168
+mooncake-transfer-engine/tent/include/tent/transport/rdma/context.h
+  s_9ba6d79f4dae40::t_4894e200225735 233-236,320
+docs/source/design/tent/configuration.md
+  s_9ba6d79f4dae40::t_4894e200225735 125-126,133-186,205-208,285-288,316-323,347-450
+.github/workflows/ci_xpu.yml
+  s_9ba6d79f4dae40::t_4894e200225735 81-88,92,128,134-136
+mooncake-store/tests/posix_file_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1643-1871
+docs/source/deployment/index.md
+  s_9ba6d79f4dae40::t_4894e200225735 32
+mooncake-pg/torch/src/pg_py.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 116-121
+mooncake-store/src/transfer_task.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 21,1179-1181,1208-1209,1216-1249,1278-1374,1828-1829,2061-2109,2158-2161,2170-2173,2183-2184,2425
+mooncake-store-rs/crates/mooncake-store-client/src/client/migration/control.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-753
+mooncake-store-rs/crates/mooncake-store-client/src/client/extent_store_cold_backend.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-2,6-8,14-15,19,24-25,35,55,63,73,78-80,190-191,206,223,282-285,363,366,558-561,619-621
+docs/source/api-reference/http/conductor-indexer.md
+  s_9ba6d79f4dae40::t_4894e200225735 80-84,352-353
+mooncake-store/tests/prefix_eviction_cli_test.py
+  s_9ba6d79f4dae40::t_4894e200225735 1-29
+mooncake-store/src/gather_read.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 25,39,46-47,87-108,112-121,123,130-133,146-148,282,482-484,525,543-545,556-560,976,978-981,985-990,995-1000,1006-1069,1076-1078,1083-1128,1248-1251,1286,1371-1373,1417-1428,1456-1457,1461-1465,1480-1487,1506-1508,1583,1620-1621
+mooncake-store/src/embedded_master.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 100-102,153-164,198-201,207-214
+.github/workflows/integration-test.yml
+  s_9ba6d79f4dae40::t_4894e200225735 181-185
+mooncake-store-rs/crates/mooncake-store-route/src/lib.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1,3-4,6,8-14,16,19,23-26,28,30-36,38-39
+mooncake-transfer-engine/benchmark/tent_backend.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 23,41-43,45,290,521-523,539,553,556-557,559
+mooncake-store/src/ha/leadership/master_service_supervisor.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 241-242,736-737,747-766,777-786,789-790,795-796,810-811,871-872,901-916,918,932-938,945,974,1030,1061,1065
+mooncake-pg/include/gpu_runtime.h
+  s_9ba6d79f4dae40::t_4894e200225735 7
+mooncake-store-rs/crates/mooncake-store-client/src/client/migration/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-726
+mooncake-store-rs/crates/mooncake-store-route/src/shim/metadata.rs
+  s_9ba6d79f4dae40::t_4894e200225735 3,5-6,8,10,12,14,16,21,29-51,57,67-68,78,83,97-104,113,117,119,134,142
+mooncake-store/tests/file_storage_config_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 427-505
+mooncake-transfer-engine/rust/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 23-27
+mooncake-store-rs/crates/mooncake-store-e2e/src/main.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1401
+mooncake-transfer-engine/src/transport/tcp_transport/tcp_transport_lane_impl.h
+  s_9ba6d79f4dae40::t_4894e200225735 615-616,1051,1063-1083,1095-1098,1100-1181,1196-1198,1219-1221,1228-1229
+mooncake-conductor/tests/special_kv_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 5-6,11,677-700,1249-1448
+  s_9ba6d79f4dae40::t_49c3ddda68bbfb 1449
+mooncake-store/src/ha/oplog/oplog_applier.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 130-132,371-390,394,436-437,439-445,450-459,466,468,474-487,489,492-493,495-497,534-589
+  s_9ba6d79f4dae40::t_5ae3ecdbcc70a1 590-591
+docs/source/design/tent/testing.md
+  s_9ba6d79f4dae40::t_4894e200225735 100,154-159,170,177-182,200-201
+mooncake-transfer-engine/src/transport/kunpeng_transport/urma/mock_urma.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 2-3,24-34,63-89,237-240,265,273,287,317
+mooncake-store/tests/master_service/dsl/scenario.h
+  s_9ba6d79f4dae40::t_4894e200225735 119,196-200,1824-1825,1895-1901
+  s_9ba6d79f4dae40::t_63ec7e4949aaf8 1902
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/resolve.rs
+  s_9ba6d79f4dae40::t_4894e200225735 152
+mooncake-store/tests/nof_heartbeat_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 67-69
+mooncake-transfer-engine/tent/src/python/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 29,36,44,52
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/redis_backend.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2,11-14,1408-1409,1434-1492,1649,1655,1659-1663,1747-1776,2061-2068,2992,3217,3238-3271,3308,3463,3470,3476,3494,4117,4157,4210,4246,4280,6820,6871,6905,6929,6934,6972,6978,6984
+mooncake-conductor/src/kvevent/event_handler.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 995
+mooncake-store-rs/crates/mooncake-store-route/src/quota/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-361
+mooncake-pg/tests/CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 15-22,63-105
+mooncake-store-rs/crates/mooncake-store-client/src/lib.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2-4
+mooncake-store-rs/crates/mooncake-store-kvcs-sys/Cargo.toml
+  s_9ba6d79f4dae40::t_4894e200225735 1-17
+mooncake-pg/tests/mooncake_worker_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 1-416
+mooncake-transfer-engine/tent/include/tent/transport/rdma/idle_yield.h
+  s_9ba6d79f4dae40::t_4894e200225735 1-69
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/admin/http.rs
+  s_9ba6d79f4dae40::t_4894e200225735 215-234,372-380,927-928,942-944,953,975,979,1034,1122,1127,1130,1585-1588,1591,1628-1629,1788-1789,1818,1822,1826,1937-1944,1951-1952,1998-2007,2037-2045,2095-2096,2172-2173,2200-2201,2220-2221,2293-2294,2297,2301,2305,2309-2310,2339-2340,3213-3214
+mooncake-store/src/config/file_storage_config.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 305-319
+mooncake-store/include/weight_store_manager.h
+  s_9ba6d79f4dae40::t_4894e200225735 54,95-97,124-131,150-161,191,195-196
+mooncake-store-rs/crates/mooncake-store-route/src/mesh/registry/readable_filter_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2,7
+mooncake-conductor/tests/prefix_indexer_test_peer.h
+  s_9ba6d79f4dae40::t_4894e200225735 32,51-61,102-127,161
+mooncake-store/tests/ha/oplog/ordered_oplog_writer_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 355-374,567-626,1749-1781,2635-2730
+  s_9ba6d79f4dae40::t_95e550154182e9 2731
+mooncake-store/src/eviction/offloading_reclaimer.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 18-19
+mooncake-store-rs/crates/mooncake-store-route/src/mesh/async_mirror.rs
+  s_9ba6d79f4dae40::t_4894e200225735 5-6,225-228,236-240,309-313,417-418,577-582
+mooncake-transfer-engine/include/transport/batch_registration.h
+  s_9ba6d79f4dae40::t_4894e200225735 20,35
+docs/source/deployment/mooncake-store-deployment-guide.md
+  s_9ba6d79f4dae40::t_4894e200225735 952
+mooncake-ep/src/mooncake_ep_elastic_kernel.cu
+  s_9ba6d79f4dae40::t_4894e200225735 751-752,781-784
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/nof/physical.rs
+  s_9ba6d79f4dae40::t_4894e200225735 31
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/namespace_isolation_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 33-36,77-198,213,225,636-637
+.github/workflows/release-musa.yaml
+  s_9ba6d79f4dae40::t_4894e200225735 7-11,15,32,58-59,91-103,196,237-258
+mooncake-store/src/storage_backend.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 2003-2006,2057-2059,2425-2428,2440-2450,2459,2470-2556,2669-2679,2681,2689-2701,2704-2707,2709-2710,2712-2715,2718-2720,3648-3649,3652,3735-3736,3741-3742,3744-3746,3756,3792,3841-3842,3873-3925,3927-3951,4751,4753,4755-4761,4845-4853,5479,5521-5526,5732-5757
+  s_9ba6d79f4dae40::t_b1f20a8d393d93 5758
+mooncake-common/tests/rpc_drain_guard_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 95-145
+mooncake-store/tests/master_service/master_service_test_peer.h
+  s_9ba6d79f4dae40::t_4894e200225735 57-59,216-225,454-457,504-506
+mooncake-store-rs/crates/mooncake-store-client/src/client/publication.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-70
+CMakeLists.txt
+  s_9ba6d79f4dae40::t_4894e200225735 83-91,257-258,262-263,269-271,291,323-326
+mooncake-common/tests/timer_scheduler_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 299-368
+mooncake-store/include/weight_store_backend.h
+  s_9ba6d79f4dae40::t_4894e200225735 31,60
+mooncake-conductor/src/kvevent/object_key_parser.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 242-252,255-263,266,269,293-299,302
+mooncake-store/tests/egm_store_pool_test.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 5,7-9,14-15,20-180,323-554
+  s_9ba6d79f4dae40::t_4ed680fd648e98 555
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/etcd_backend.rs
+  s_9ba6d79f4dae40::t_4894e200225735 2,18,20-25,80,152,480-547,566-567,971-1029,1416-1438,2610,2856,2863,2869,2887,3034-3073
+  s_9ba6d79f4dae40::t_cbe4f28888c009 3074
+mooncake-transfer-engine/src/transfer_engine.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 28,161-162,222-234,768-774,783-792,964-974,976,978-987,994-995,998,2404-2419
+  s_9ba6d79f4dae40::t_7b08a2e541b8ad 2420
+mooncake-ep/benchmarks/elastic_buffer_perf.py
+  s_9ba6d79f4dae40::t_4894e200225735 91
+mooncake-store-rs/crates/mooncake-store-rs-runtime/src/integration_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 28-29,31-37
+mooncake-transfer-engine/src/transport/rdma_transport/endpoint_store.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 41-44,46,48,54-67,74-77,87,89-114,116-125,130-154,161-172,174-185,187,190-192,196-218,222-226,228-255,259-262,265-275,277,279,282,289-310,315-322,324-325,333-358,379-382,384,386,392-405,412-415,427-449,452-463,466-484,494-497,500-537,539,556-578,582-586,588-615,620-630,632,634,637,639,644-666,670-673,678-680,685-707,711-723,725-726
+mooncake-store/src/master_client.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 443-446,489-492,662-669,1065-1076
+  s_9ba6d79f4dae40::t_f1f16dcb1a80ef 442,1077-1080
+mooncake-store-rs/crates/mooncake-store-client/src/client/cold_tier/restore.rs
+  s_9ba6d79f4dae40::t_4894e200225735 5-9,119,452-456,458-460,488,743,1303-1305,1433,2265,2396-2398
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/mod.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-11,13,27-32,34,42-47,842-877,1218-1247,1483-1508,1722-1765,2084,2094,2251,2254,2269,2279,2341-2364,2591-2671,3143,3148-3149,3163,3183,3187,3196-3197,3852,3943,4032,4110,4218,4251,5321,5326,5330,5338,8879,9506,9638,9770,9841,10031,10041-10043,15239-15242,15333-15336,16897,18380,18392,18400-18401,18417,18437,19478,19504,19566,19609-19613,20149,22127,22130,22134-22135,22193,22234,22243,22284,22925,22934,22996-23008,23241,23498,24514,24657
+mooncake-store-rs/crates/mooncake-store-rs-metadata/src/keyspace.rs
+  s_9ba6d79f4dae40::t_4894e200225735 230-237,598
+mooncake-store-rs/crates/mooncake-store-route/src/metrics.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1,3-20
+mooncake-store-rs/crates/mooncake-store-client/src/client/tests/perf_invariant_tests.rs
+  s_9ba6d79f4dae40::t_4894e200225735 45,176,182,190,196
+mooncake-store-rs/crates/mooncake-store-rs-metadata/tests/discovery_pages.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-144
+mooncake-store-rs/crates/mooncake-store-route/tests/authority_cas.rs
+  s_9ba6d79f4dae40::t_4894e200225735 1-242
+mooncake-store/src/local_ssd/manager.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 3-4,10-46,48-65,67,69,77-83,92-98,111-113,120,123-125,128-130,132-142,145-170,172,178,181
+mooncake-store/src/rpc_service.cpp
+  s_9ba6d79f4dae40::t_4894e200225735 138-144,191-192,195-196,199,201-202,205-207,1676-1726,2307-2346,2625,2646-2649
+README.md
+  s_9ba6d79f4dae40::t_8038b2d9d230ad 38,46,276
+mooncake-store-rs/Cargo.lock
+  s_9ba6d79f4dae40::t_76285f291bd04f 1319,1331,1375-1381,1387,1398,1434,1449
+mooncake-store-rs/crates/mooncake-store-rs-admin/src/bin/mooncake-store-rs-admin.rs
+  s_9ba6d79f4dae40::t_f1d569865ef5f3 22,165-176,536-552,558-560,566-571,783,1225,1228-1235,1408,2047,2103,2169-2170,2173,2203,2215,2269,2311
+mooncake-store-rs/crates/mooncake-store-rs-cli/src/bin/mooncake-store-rs-bench/setup.rs
+  s_9ba6d79f4dae40::t_9fa28913d14b17 9-10
+mooncake-transfer-engine/tent/include/tent/transport/rdma/rdma_transport.h
+  s_9ba6d79f4dae40::t_4ddf8fdcb6391b 22,27,43,75-82,95-97,153-159,259-262,265-268
+mooncake-transfer-engine/tent/include/tent/transport/rdma/slice.h
+  s_9ba6d79f4dae40::t_03dad01d5bc628 157-192,211-214,217,219,270-272
+mooncake-transfer-engine/tent/include/tent/transport/rdma/workers.h
+  s_9ba6d79f4dae40::t_a94ccda9aa4ff3 28-29,102-104,106,184-191,269-272,287-288,321-342,364-387,596-597,608-613,623-648,736-739
+mooncake-transfer-engine/tent/src/CMakeLists.txt
+  s_9ba6d79f4dae40::t_6bd86748af0457 218,254,257-293,306-333
+mooncake-transfer-engine/tent/src/common/config.cpp
+  s_9ba6d79f4dae40::t_3eaaf79a459801 302,304-305,409-410,426-439,498,507-508,569-626,634,638-645,647-649,740,743-746,749-752,756,761-762
+mooncake-transfer-engine/tent/src/common/config_lifecycle.cpp
+  s_9ba6d79f4dae40::t_9eff6155f1f2b1 36
+mooncake-transfer-engine/tent/src/metrics/config_loader.cpp
+  s_9ba6d79f4dae40::t_12d0015a830fd8 73
+mooncake-transfer-engine/tent/src/metrics/tent_metrics.cpp
+  s_9ba6d79f4dae40::t_4edd4a05d394f7 38-39,298-300,302-303,1170
+mooncake-transfer-engine/tent/src/platform/ascend/ascend_probe.cpp
+  s_9ba6d79f4dae40::t_e4a58958a053dd 152-156,160-171
+mooncake-transfer-engine/tent/src/platform/cpu_probe.cpp
+  s_9ba6d79f4dae40::t_9f513bbe15cd05 137-138,155,241
+mooncake-transfer-engine/tent/src/platform/cuda/cuda_stream_pool.cpp
+  s_9ba6d79f4dae40::t_5119f28d9e0b2f 17,21-84,114-119,121,124,139-144,150,156,158-160,174-182
+mooncake-transfer-engine/tent/src/runtime/platform.cpp
+  s_9ba6d79f4dae40::t_9945f6b7d1f559 61-68,71-76
+mooncake-transfer-engine/tent/src/runtime/segment_manager.cpp
+  s_9ba6d79f4dae40::t_04a5288f3e60f3 45-54,72-85,131,141-208,212-215,217,222-291,316-323,328-329
+mooncake-transfer-engine/tent/src/runtime/slab.cpp
+  s_9ba6d79f4dae40::t_809f3e787437d9 90-96,98,100-101,105,110,113-114,118,120-126,128
+mooncake-transfer-engine/tent/src/runtime/transfer_engine_impl.cpp
+  s_9ba6d79f4dae40::t_534c3fabec49d1 59-61,76-84,453-456,460-461,483,608-610,652,1052-1058,1104-1267,1269-1296,1315-1335,1452-1456,1461-1465,1508-1513,1562,1567-1571,1651-1655,1705-1710,1716-1717,1733-1814,1832-1847,1871,2940-2957,3056,3582,3979,4095,4104,4148-4277,4338-4340,4429-4433,4436-4456,4780,4807,4831,4835,5009-5013,5018-5020,5024-5043,5045,5365,5369,5440,5449,5465,5470,5487,5514,6167-6173,6305-6308,6330-6336,6353-6355
+mooncake-transfer-engine/tent/src/transfer_engine.cpp
+  s_9ba6d79f4dae40::t_3a6fefb160b2ad 356-361
+mooncake-transfer-engine/tent/src/transfer_engine_c.cpp
+  s_9ba6d79f4dae40::t_03f3a2bfb153fd 378
+mooncake-transfer-engine/tent/src/transport/fabric/fabric_context.cpp
+  s_9ba6d79f4dae40::t_18c2ae1cb9cbd3 148-151
+mooncake-transfer-engine/tent/src/transport/fabric/fabric_transport.cpp
+  s_9ba6d79f4dae40::t_ac32c0d396de3d 358,482-483,763-779,782,794-796,798-799,804,811-812
+mooncake-transfer-engine/tent/src/transport/hp_tcp/hp_tcp_client.cpp
+  s_9ba6d79f4dae40::t_d919d234f0d010 110,113,125-141,213-221
+mooncake-transfer-engine/tent/src/transport/mnnvl/mnnvl_transport.cpp
+  s_9ba6d79f4dae40::t_a95d81cd92266d 1094-1110,1144-1155,1165,1181,1225,1337-1343,1379-1381,1530
+mooncake-transfer-engine/tent/src/transport/rdma/buffers.cpp
+  s_9ba6d79f4dae40::t_a9f12ecb2c9c6b 18-21,118-127,130-138,147-180,182,184-187,189-199
+mooncake-transfer-engine/tent/src/transport/rdma/context.cpp
+  s_9ba6d79f4dae40::t_8a12cc7fb3d72c 400-417,419-421,478-479,514-518,589-590,599-605,620-628,632,640,644-646,654-663,714-715,887-909,912-913,915
+mooncake-transfer-engine/tent/src/transport/rdma/cq.cpp
+  s_9ba6d79f4dae40::t_bdee2990acde3f 38,40-41,46-54
+mooncake-transfer-engine/tent/src/transport/rdma/endpoint.cpp
+  s_9ba6d79f4dae40::t_e8fa828c637750 199,201-202,273,283,820,861-864,866-870,881,884-890,929-933,1280,1285,1413-1429,1446-1450,1452,1457,1506,1517
+mooncake-transfer-engine/tent/src/transport/rdma/endpoint_store.cpp
+  s_9ba6d79f4dae40::t_a74989f03fd420 31-46,56-65,67,73-86,91-105,107,109-113,116-117,125-134,140-142,173-175,197,242-251,253,259-271,276-295,298,300-304,307-308,329-338,344-346,379-381,405
+mooncake-transfer-engine/tent/src/transport/rdma/quota.cpp
+  s_9ba6d79f4dae40::t_a9fcfb732d7aee 596-597,657-661,666-667,672,684-696
+mooncake-transfer-engine/tent/src/transport/rdma/rdma_transport.cpp
+  s_9ba6d79f4dae40::t_ae778cc6237b99 20-21,29,38,100-129,132-138,140-143,162,189-191,198-212,216-220,223-276,278,283-292,294,296,298,300-302,310-311,331,333-334,338-359,447-457,475,507-508,523-526,538,542-608,644-648,652-656,701,712,724,730,789-793,841-850,860,864-865,900,917,939-942,1022-1023,1419,1510-1511,1513-1521,1526-1590
+mooncake-transfer-engine/tent/src/transport/rdma/workers.cpp
+  s_9ba6d79f4dae40::t_79cfb1bf3e82b9 26,30,34,47-63,95-110,159-160,322,328-331,360,495-500,591-593,599-607,692-693,697,746-752,781-785,793-794,814,817-819,837-888,894,898-905,907-922,938,954-959,965-969,993,1009,1011-1034,1056,1068,1071,1082-1090,1095-1108,1116-1128,1149,1240,1244-1254,1361,1388,1531-1532,1534,1593-1594,1617,1623-1631,1636,1645,1701-1704,1715-1717,1727-1732,1735-1737,1765-1767,1769,1867,1893,1901-1902,1904-1907,1972-1976,2175-2176,2178-2196,2296-2297,2441,2522-2524,2566,2578,2611-2612,2645,2667-2669,2695-2705
+mooncake-transfer-engine/tent/src/transport/shm/shm_transport.cpp
+  s_9ba6d79f4dae40::t_e1a75b8e4649d4 165,168-177,179,231-252,254-283,289-290,332
+mooncake-transfer-engine/tent/tests/CMakeLists.txt
+  s_9ba6d79f4dae40::t_abea5727f2eeef 367-370,1161-1164
+mooncake-transfer-engine/tent/tests/ascend_direct_transport_test.cpp
+  s_9ba6d79f4dae40::t_031c690d174106 46,65,102,158,1800-1933
+mooncake-transfer-engine/tent/tests/cuda_pointer_gpu_test.cpp
+  s_9ba6d79f4dae40::t_de63c4a1f66a9e 45-109,265-299
+mooncake-transfer-engine/tent/tests/cuda_pointer_test.cpp
+  s_9ba6d79f4dae40::t_b49e01a99048d9 44,59,134,154-157,273-301,317-370
+mooncake-transfer-engine/tent/tests/device_selector_test.cpp
+  s_9ba6d79f4dae40::t_78149a442e94df 24,1111-1116,1118-1139,1141-1150,1153
+mooncake-transfer-engine/tent/tests/endpoint_lifecycle_test.cpp
+  s_9ba6d79f4dae40::t_49227a021b56af 40-41,44-46,387-401,553,558,562,569,573
+mooncake-transfer-engine/tent/tests/fabric_transport_test.cpp
+  s_9ba6d79f4dae40::t_dea20b0c556177 23-26,31-32,39,41,44,49,51,55-111,114-501
+mooncake-transfer-engine/tent/tests/hp_tcp_socket_test.cpp
+  s_9ba6d79f4dae40::t_0127a43ac89fa0 6-8,12-13,16-17,183-314
+mooncake-transfer-engine/tent/tests/metrics_config_loader_test.cpp
+  s_9ba6d79f4dae40::t_8e6755e5406836 64,78,88,105,207,215,229,299-300,304,308-318
+mooncake-transfer-engine/tent/tests/metrics_recording_test.cpp
+  s_9ba6d79f4dae40::t_7c5176ec924d89 1659-1698,2084-2177
+mooncake-transfer-engine/tent/tests/rdma_transport_test.cpp
+  s_9ba6d79f4dae40::t_c685ff9b4d52bf 15,17-18,33,36,40,52,64,83-100,134-173,181,194-211,348,351,353,375,378,380,414,419,435,463-468,710-712,814-856,874-875,955-956,1319-1520,1714-1764,1984-1985,2100-2149,3150-3151,3164-3166,3195-3199,3233,3236,3250,3305-3331,3335,3359,3393-3394,3433,3436-3509,3515,3519-3522,3529-3638,3686,3689,3729-3734,3741-3746,3766-3789,3834,3846-3849,4098-4194,4496-4506,5780-5841,6059-6093,6184-6268,7151-7354,7455-7668,7811-7821,7831-7833,7835-7837,7842-7844,7859-7883,8380,8386,8397,8414-8423,8426,8431-8434,8621-8667
+mooncake-transfer-engine/tent/tests/request_merge_test.cpp
+  s_9ba6d79f4dae40::t_882b70269f6fac 117,308,324-330,371,383,615,657
+mooncake-transfer-engine/tent/tests/runtime_queue_dispatch_test.cpp
+  s_9ba6d79f4dae40::t_691859d52ea9d1 27,61-68,122-129,215-221,223-224,237-251,254-256,263,276,328-584
+mooncake-transfer-engine/tent/tests/segment_manager_test.cpp
+  s_9ba6d79f4dae40::t_9e85f0715ee5a7 29-30,32,38,969-1299
+mooncake-transfer-engine/tent/tests/shm_transport_test.cpp
+  s_9ba6d79f4dae40::t_80fcac080ed899 26,28,39-110,188-334
+mooncake-transfer-engine/tent/tests/slab_test.cpp
+  s_9ba6d79f4dae40::t_3791bdbdf11730 162-193
+mooncake-transfer-engine/tent/tests/submit_segment_test.cpp
+  s_9ba6d79f4dae40::t_a773aa6a2377bd 76-79,88-96,143-157,161-162,189-203,474-589
+mooncake-transfer-engine/tent/tests/transfer_engine_config_override_test.cpp
+  s_9ba6d79f4dae40::t_6531516700c7e9 329-339,344-346,354,362-427,662-686,738-765
+mooncake-transfer-engine/tests/CMakeLists.txt
+  s_9ba6d79f4dae40::t_1b0e08af68c2c7 406-413,746-756
+mooncake-transfer-engine/tests/endpoint_store_test.cpp
+  s_9ba6d79f4dae40::t_520fbb24e6c191 22-26,28,30-31,34-35,55-225,251-253,263-272,408-940
+mooncake-transfer-engine/tests/rdma_endpoint_state_test.cpp
+  s_9ba6d79f4dae40::t_56ab4a316a6f02 706-712,976-1058
+mooncake-transfer-engine/tests/tcp_socket_options_test.cpp
+  s_9ba6d79f4dae40::t_d84917c39728e9 1-795
+mooncake-transfer-engine/tests/transfer_metadata_test.cpp
+  s_9ba6d79f4dae40::t_bbdf104f66f922 37,174,204,209,597-1055
+mooncake-transfer-engine/tests/ub_context_cleanup_test.cpp
+  s_9ba6d79f4dae40::t_4e49f2aa94432b 1-196
+mooncake-wheel/mooncake/pg.py
+  s_9ba6d79f4dae40::t_7c4416cd024efe 22,47-60,124,149-150,235-236,247,333-351,362-370,376,380,403,435-441,484,486,489,492,521-525
+mooncake-wheel/tests/test_standalone_store_e2e.py
+  s_9ba6d79f4dae40::t_93195e312e93ae 210-230
+python/CMakeLists.txt
+  s_9ba6d79f4dae40::t_106efacd772c4c 37
+python/mooncake/compression/__init__.py
+  s_9ba6d79f4dae40::t_b8f07a6f3241d9 1-127
+python/mooncake/compression/contracts.py
+  s_9ba6d79f4dae40::t_cfa5fc14f56844 1-276
+python/mooncake/compression/errors.py
+  s_9ba6d79f4dae40::t_61ae5de56cadee 1-48
+python/mooncake/compression/formats.py
+  s_9ba6d79f4dae40::t_a5507f03ab37df 1-141
+python/mooncake/compression/host_adapter.py
+  s_9ba6d79f4dae40::t_93f6f1ac5dddc6 1-435
+python/mooncake/compression/paged_adapter.py
+  s_9ba6d79f4dae40::t_7461b4f30bf05f 1-502
+python/mooncake/compression/pd_session.py
+  s_9ba6d79f4dae40::t_e6b6099985494d 1-183
+python/mooncake/compression/registry.py
+  s_9ba6d79f4dae40::t_37a6d9e4a89792 1-176
+python/mooncake/compression/slots.py
+  s_9ba6d79f4dae40::t_76b25ea4322db0 1-186
+python/mooncake/compression/store_base.py
+  s_9ba6d79f4dae40::t_32fba72307a3dc 1-209
+python/mooncake/mooncake_elastic_buffer.py
+  s_9ba6d79f4dae40::t_14c0cfc778e562 2287-2296,2331-2337,2358,2383-2385,2391,2398,2718,2753
+python/mooncake/mooncake_ep_buffer.py
+  s_9ba6d79f4dae40::t_bf07db6a51ebb4 59-106,955-956,1003,1055,1074,1152-1161,1179,1181,1183-1204,1206-1227,1232-1237,1239-1251,1477,1479-1480,1578-1611,1620,1628-1629,1633-1635,1638,1645,1653-1654,1832,1842-1843,1848,1850-1851,1854,1866,1876-1877,1909-1910,1921,1933-1940,1944-1953
+python/mooncake/structured_object_store.py
+  s_9ba6d79f4dae40::t_718ba97c7f3414 3762-3763,3771,3779-3786,3794,3808-3810,3815-3827
+python/tests/compression/test_contracts_and_formats.py
+  s_9ba6d79f4dae40::t_281f93322130bb 1-135
+python/tests/compression/test_registry_and_adapters.py
+  s_9ba6d79f4dae40::t_64a92bd01f3306 1-1098
+python/tests/compression/test_slots_and_safety.py
+  s_9ba6d79f4dae40::t_bfaafdc7fc60a0 1-139
+python/tests/ep/test_elastic_buffer.py
+  s_9ba6d79f4dae40::t_38a06eabe1af29 126
+python/tests/ep/test_ep_buffer_fallback_edge_cases.py
+  s_9ba6d79f4dae40::t_25fb6b69ac7d7f 1-105
+python/tests/ep/test_mooncake_ep.py
+  s_9ba6d79f4dae40::t_66dac263dd703f 85-137
+python/tests/store/test_structured_object_store.py
+  s_9ba6d79f4dae40::t_d9237c3c14f043 9,6504-6507,6550,6557-6558,6561-6567,6569-6574,6576-6583
+scripts/build_wheel.sh
+  s_9ba6d79f4dae40::t_e9333c802f2e9d 453-454,505,523
+scripts/ci/run_tent_cpu_profile.sh
+  s_9ba6d79f4dae40::t_a98f74aae6c826 74,78,99-105
+scripts/ci/tests/test_github_mirrors.py
+  s_9ba6d79f4dae40::t_69a1b5a3ceec56 1-101
+scripts/ci/tests/test_nightly_ci.py
+  s_9ba6d79f4dae40::t_2a7f0b833ef8cb 185-211
+scripts/ci/tests/test_pre_release_slack_notify.py
+  s_9ba6d79f4dae40::t_55b29fb29249c7 24,130,188
+scripts/ci/tests/test_release_npu.py
+  s_9ba6d79f4dae40::t_53bdbaa1bf5bd3 55-56
+scripts/ci/tests/test_smoke_conductor_wheel.py
+  s_9ba6d79f4dae40::t_b67fc1fbdcf5f0 346
+scripts/ci/tests/test_xpu_ci.py
+  s_9ba6d79f4dae40::t_5c8fea273bd797 9,625-635,664-671,676-709
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "62d6f3b518793f43e89cf6693d3c4e7ecabd869b",
+  "prompts": {},
+  "sessions": {
+    "s_58720eb753e535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c845-30af-7053-82ff-be8e4150e8f8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    },
+    "s_9ba6d79f4dae40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb32-dd4c-7390-abd8-a7801ad88bf4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4894e200225735": 1,
+    "t_8f77086f273d73": 1
+  }
+}

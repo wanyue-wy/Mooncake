@@ -1,0 +1,78 @@
+docs/source/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 1-4,6-18,21-25,28-30,32-34,36-40,42,45-49,51,54-59,61-115,122-123,125,133-134,136,144-145,147,155-156,158,166-167,169,177-178,180,191,195,199-202,206,210-215,218,222,225-226,231,240,251-252
+docs/source/deployment/integrations/vllm/vllm-mooncakestoreconnector.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 3
+docs/source/design/store/mooncake-store.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 894,896-897,899-903
+docs/source/deployment/ssd/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 17-18
+docs/source/_static/custom.css
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 10-63,66-120,124-265,267-281,284,286-288,291,293-459
+docs/source/performance/vllm/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 14-15
+docs/source/api-reference/cpp/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 13-15
+docs/source/performance/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 1-18
+docs/source/performance/mooncake/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 20-27
+docs/source/deployment/integrations/tokenspeed.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 1-207
+docs/source/deployment/store-rs/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 24-33
+docs/source/conf.py
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 86-88
+docs/source/design/transfer-engine/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 3-9,666-667,675,683,691
+docs/source/api-reference/rust/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 14-17
+docs/source/api-reference/python/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 16-21
+docs/source/deployment/integrations/vllm/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 33,43
+docs/source/deployment/integrations/vllm/vllm-integration-v1.0.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 3
+docs/source/deployment/integrations/vllm/vllm-integration-v0.2.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 3
+docs/source/getting_started/supported-protocols.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 825-834
+docs/source/deployment/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 14-24,32
+docs/source/performance/sglang/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 14-15
+docs/source/deployment/integrations/lmcache/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 31-32
+docs/source/deployment/integrations/sglang/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 51-53
+docs/source/api-reference/http/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 13-15
+docs/source/design/tent/overview.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 85,93,101,109,117,125,133,141
+docs/source/design/store/store-rs/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 23-26
+docs/source/deployment/integrations/vllm/vllm-integration-v0.3.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 3
+docs/source/troubleshooting/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 11-20
+docs/source/design/mooncake-reshard/index.md
+  s_e59df9eaa9bf76::t_e7d8b646909ae7 10-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4ce0b31b947d9a059466f9816332e87308eafd87",
+  "prompts": {},
+  "sessions": {
+    "s_e59df9eaa9bf76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac18-1b28-74d1-963c-3b8d206ef24d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanyue.wy <wanyue.wy@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e7d8b646909ae7": 7
+  }
+}
